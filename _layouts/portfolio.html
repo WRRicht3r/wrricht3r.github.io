@@ -1,0 +1,242 @@
+{% assign portfolio_blocks = content | split: '<!-- portfolio-slot -->' %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ page.description | escape }}">
+<title>William Richter | Research, writing &amp; institutional communications</title>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<div id="wr4">
+
+
+<header>
+<a class="logo" href="#wr4" aria-label="William Richter, back to top">WR.</a>
+<nav aria-label="Portfolio"><a href="#wr4about">About</a><a href="#wr4institutional">Institutional</a><a href="#wr4services">Services</a><a href="#wr4work">Selected work</a><a href="#wr4speaking">Speaking</a><a href="#wr4technical">Technical Work</a><a class="header-contact" href="#wr4contact">Contact me</a></nav>
+</header>
+<main id="main"><section class="hero">
+<div>
+<div class="label">{{ portfolio_blocks[1] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+{{ portfolio_blocks[2] }}
+<div class="sub">{{ portfolio_blocks[3] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+<div class="label" style="margin-top:13px">{{ portfolio_blocks[4] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+{{ portfolio_blocks[5] }}
+
+<div class="actions">
+<a class="btn" href="#wr4institutional">Explore my expertise ↓</a><a class="btn outline" href="#wr4contact">Work with me</a>
+</div>
+<div class="social">{{ portfolio_blocks[6] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+</div>
+<figure class="portrait"><img src="{{ '/assets/william-richter.jpg' | relative_url }}" width="1000" height="1000" alt="William Richter"></figure>
+</section>
+<div class="institutional-note">
+<div class="label">{{ portfolio_blocks[7] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[8] }}</div>
+<div class="metrics">
+<div>
+<strong>10+ years</strong><span>Editorial and communications experience</span>
+</div>
+<div>
+<strong>$500K+</strong><span>Governance milestone payouts associated with reporting</span>
+</div>
+<div>
+<strong>2021–25</strong><span>SORA ecosystem editorial contributions</span>
+</div>
+</div>
+
+<section id="wr4about">
+{{ portfolio_blocks[9] }}
+
+
+
+
+
+</section>
+
+<section class="dark" id="wr4institutional">
+<div class="label">{{ portfolio_blocks[10] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+{{ portfolio_blocks[11] }}
+
+<div class="grid" style="margin-top:25px">
+<div class="service">
+<div class="label">{{ portfolio_blocks[12] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[13] }}</div>
+<div class="service">
+<div class="label">{{ portfolio_blocks[14] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[15] }}</div>
+<div class="service">
+<div class="label">{{ portfolio_blocks[16] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[17] }}</div>
+<div class="service">
+<div class="label">{{ portfolio_blocks[18] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[19] }}</div>
+</div>
+<div style="border-top:1px solid #69897b;margin-top:20px;padding-top:19px">
+<div class="label">{{ portfolio_blocks[20] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+{{ portfolio_blocks[21] }}
+</div>
+</section>
+
+<section style="background:#e4ebe0" id="wr4services">
+<div class="label">{{ portfolio_blocks[22] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+{{ portfolio_blocks[23] }}
+
+<div class="grid">
+<div class="service">{{ portfolio_blocks[24] }}</div>
+<div class="service">{{ portfolio_blocks[25] }}</div>
+<div class="service">{{ portfolio_blocks[26] }}</div>
+<div class="service">{{ portfolio_blocks[27] }}</div>
+<div class="service">{{ portfolio_blocks[28] }}</div>
+<div class="service">{{ portfolio_blocks[29] }}</div>
+</div>
+<a class="btn" href="#wr4contact" style="margin-top:20px">Discuss an opportunity</a>
+</section>
+
+<section id="wr4work">
+<div class="label">{{ portfolio_blocks[30] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+{{ portfolio_blocks[31] }}
+
+
+<details class="project">
+<summary>{{ portfolio_blocks[32] | remove_first: "<p>" | remove_first: "</p>" | strip }}</summary>
+{{ portfolio_blocks[33] }}
+
+
+</details>
+<div class="filters" role="group" aria-label="Filter selected work" hidden>
+<button type="button" aria-pressed="true" class="active" data-filter="all">All work</button><button type="button" aria-pressed="false" data-filter="web3">Web3 &amp; DeFi</button><button type="button" aria-pressed="false" data-filter="governance">Governance</button><button type="button" aria-pressed="false" data-filter="institutional">Institutional</button><button type="button" aria-pressed="false" data-filter="science">Science &amp; technology</button>
+</div>
+<p id="filter-status" class="sr-only" role="status"></p>
+<div class="grid">
+<article class="tile" data-cat="institutional"><div class="cover">{{ portfolio_blocks[34] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+<div class="body">
+<div class="label">{{ portfolio_blocks[35] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[36] }}</div></article>
+<article class="tile" data-cat="governance"><div class="cover" style="background:#dce6d9;color:#123d32">{{ portfolio_blocks[37] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+<div class="body">
+<div class="label">{{ portfolio_blocks[38] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[39] }}</div></article>
+<article class="tile" data-cat="web3"><div class="cover" style="background:#79563d">{{ portfolio_blocks[40] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+<div class="body">
+<div class="label">{{ portfolio_blocks[41] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[42] }}</div></article>
+<article class="tile" data-cat="governance"><div class="cover">{{ portfolio_blocks[43] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+<div class="body">
+<div class="label">{{ portfolio_blocks[44] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[45] }}</div></article>
+<article class="tile" data-cat="web3"><div class="cover" style="background:#dce6d9;color:#123d32">{{ portfolio_blocks[46] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+<div class="body">
+<div class="label">{{ portfolio_blocks[47] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[48] }}</div></article>
+<article class="tile" data-cat="science"><div class="cover" style="background:#ded5c6;color:#123d32">{{ portfolio_blocks[49] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+<div class="body">
+<div class="label">{{ portfolio_blocks[50] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[51] }}<details><summary style="font-size:13px">{{ portfolio_blocks[52] | remove_first: "<p>" | remove_first: "</p>" | strip }}</summary>{{ portfolio_blocks[53] }}</details>
+</div></article>
+<article class="tile" data-cat="science"><div class="cover" style="background:#dce6d9;color:#123d32">{{ portfolio_blocks[54] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+<div class="body">
+<div class="label">{{ portfolio_blocks[55] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[56] }}<details><summary style="font-size:13px">{{ portfolio_blocks[57] | remove_first: "<p>" | remove_first: "</p>" | strip }}</summary>{{ portfolio_blocks[58] }}</details>
+</div></article>
+<article class="tile" data-cat="science"><div class="cover" style="background:#79563d">{{ portfolio_blocks[59] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+<div class="body">
+<div class="label">{{ portfolio_blocks[60] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[61] }}</div></article>
+</div>
+</section>
+
+<section>
+<div class="label">{{ portfolio_blocks[62] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+{{ portfolio_blocks[63] }}
+
+<div class="project">
+<div class="label">{{ portfolio_blocks[64] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[65] }}</div>
+<div class="project">
+<div class="label">{{ portfolio_blocks[66] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[67] }}</div>
+<div class="project">
+<div class="label">{{ portfolio_blocks[68] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[69] }}</div>
+</section>
+
+<section id="wr4speaking">
+{{ portfolio_blocks[70] }}
+
+<details class="project" open>
+<summary>{{ portfolio_blocks[71] | remove_first: "<p>" | remove_first: "</p>" | strip }}</summary>
+{{ portfolio_blocks[72] }}
+</details>
+</section>
+
+<section id="wr4technical">
+{{ portfolio_blocks[73] }}
+
+<details class="project" open>
+<summary>{{ portfolio_blocks[74] | remove_first: "<p>" | remove_first: "</p>" | strip }}</summary>
+{{ portfolio_blocks[75] }}
+</details>
+{{ portfolio_blocks[76] }}
+<div class="project">
+<div class="label">{{ portfolio_blocks[77] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+{{ portfolio_blocks[78] }}
+
+
+<div class="actions">
+{{ portfolio_blocks[79] | remove_first: "<p>" | remove_first: "</p>" | strip }}
+
+
+</div>
+</div>
+<div class="project">
+<div class="label">{{ portfolio_blocks[80] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+{{ portfolio_blocks[81] }}
+
+
+
+</div>
+<div class="project">
+<div class="label">{{ portfolio_blocks[82] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[83] }}</div>
+<div class="project">
+<div class="label">{{ portfolio_blocks[84] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[85] }}</div>
+<div class="project">
+<div class="label">{{ portfolio_blocks[86] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[87] }}</div>
+<div class="project">
+<div class="label">{{ portfolio_blocks[88] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[89] }}</div>
+<div class="project">
+<div class="label">{{ portfolio_blocks[90] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[91] }}</div>
+<div class="actions"><a class="btn outline" href="https://github.com/WRRicht3r?tab=repositories" target="_blank" rel="noopener noreferrer">Explore GitHub repositories ↗</a></div>
+<div style="border-top:1px solid #bdcabc;padding-top:20px;margin-top:24px">
+<div class="label">{{ portfolio_blocks[92] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+{{ portfolio_blocks[93] }}
+
+
+</div>
+</section>
+
+<section style="background:#fff">
+<div class="label">{{ portfolio_blocks[94] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
+{{ portfolio_blocks[95] }}
+
+<details><summary>{{ portfolio_blocks[96] | remove_first: "<p>" | remove_first: "</p>" | strip }}</summary><div class="label" style="margin-top:10px">{{ portfolio_blocks[97] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[98] }}</details>
+<details><summary>{{ portfolio_blocks[99] | remove_first: "<p>" | remove_first: "</p>" | strip }}</summary><div class="label" style="margin-top:10px">{{ portfolio_blocks[100] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[101] }}</details>
+<details><summary>{{ portfolio_blocks[102] | remove_first: "<p>" | remove_first: "</p>" | strip }}</summary><div class="label" style="margin-top:10px">{{ portfolio_blocks[103] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[104] }}</details>
+<details><summary>{{ portfolio_blocks[105] | remove_first: "<p>" | remove_first: "</p>" | strip }}</summary><div class="label" style="margin-top:10px">{{ portfolio_blocks[106] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[107] }}</details>
+<details><summary>{{ portfolio_blocks[108] | remove_first: "<p>" | remove_first: "</p>" | strip }}</summary><div class="label" style="margin-top:10px">{{ portfolio_blocks[109] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[110] }}</details>
+
+<details><summary>{{ portfolio_blocks[111] | remove_first: "<p>" | remove_first: "</p>" | strip }}</summary>{{ portfolio_blocks[112] }}</details>
+<details><summary>{{ portfolio_blocks[113] | remove_first: "<p>" | remove_first: "</p>" | strip }}</summary>{{ portfolio_blocks[114] }}</details>
+</section>
+{% assign extra = portfolio_blocks[117] | remove: '<!-- Optional new section: add a Markdown heading and text below this comment. -->' | strip %}
+{% if extra != empty %}<section id="additional-work">{{ extra }}</section>{% endif %}
+</main>
+<footer id="wr4contact">
+<!-- Deliberately hatless. -->
+<span class="contact-cat" aria-hidden="true">
+<svg width="29" height="27" viewbox="0 0 29 27" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+  <path d="M5.4 12.2 5 4.6l6 4.4a12 12 0 0 1 7 0l6-4.4-.4 7.6c1.2 1.2 1.8 2.7 1.8 4.2 0 4.1-4.4 6.5-10.9 6.5S3.6 20.5 3.6 16.4c0-1.5.6-3 1.8-4.2Z"></path>
+  <path d="M9.9 14.5h.2m8.8 0h.2m-6 2.2 1.4 1.1 1.4-1.1M5.8 16.8 1 15.9m4.8 3-4.4 1.2m21.8-3.3 4.8-.9m-4.8 3 4.4 1.2"></path>
+</svg>
+</span>
+{{ portfolio_blocks[115] }}
+
+
+<div class="social">
+{{ portfolio_blocks[116] | remove_first: "<p>" | remove_first: "</p>" | strip }}
+
+
+
+
+</div>
+</footer>
+<script src="{{ '/assets/filters.js' | relative_url }}"></script>
+</div>
+</body>
+</html>

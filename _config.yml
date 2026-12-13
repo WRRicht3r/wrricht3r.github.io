@@ -1,0 +1,5 @@
+title: William Richter
+markdown: kramdown
+kramdown:
+  input: Kramdown
+exclude: [README.md]

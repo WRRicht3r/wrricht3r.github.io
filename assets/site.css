@@ -1,0 +1,100 @@
+
+#wr4{background:#f5f2eb;color:#123d32;font:14px/1.65 Arial,sans-serif;border-radius:8px;overflow:hidden}
+#wr4 *{box-sizing:border-box}
+#wr4 a{color:inherit;text-decoration:none}
+#wr4 header{background:#123d32;color:#f5f2eb;padding:20px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+#wr4 .logo{font:bold 27px Georgia,serif}
+#wr4 nav{display:flex;gap:14px;flex-wrap:wrap;font-size:11px}
+#wr4 section{padding:39px 6%}
+#wr4 h1,#wr4 h2,#wr4 h3{font-family:Georgia,serif;font-weight:normal;line-height:1.15;margin:10px 0 16px}
+#wr4 h1{font-size:clamp(38px,7vw,68px);letter-spacing:-2px}
+#wr4 h2{font-size:32px;letter-spacing:-.7px}
+#wr4 h3{font-size:21px}
+#wr4 p{color:#43554c;margin:10px 0}
+#wr4 .label{font-size:10px;letter-spacing:1.6px;text-transform:uppercase;color:#79563d;font-weight:bold}
+#wr4 .hero{display:grid;grid-template-columns:1.7fr 1fr;align-items:start;gap:24px;padding-top:46px;padding-bottom:35px}
+#wr4 .portrait{aspect-ratio:4/5;background:#ded5c6;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:15px;text-align:center;margin-top:12px}
+#wr4 .portrait svg{width:65%;max-width:125px}
+#wr4 .portrait small{font-size:10px;color:#79563d;margin-top:12px}
+#wr4 .sub{font:normal 24px Georgia,serif}
+#wr4 .actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
+#wr4 .btn{padding:10px 15px;font-size:12px;background:#123d32;color:#fff;border:1px solid #123d32;border-radius:3px;display:inline-block}
+#wr4 .outline{color:#123d32;background:transparent}
+#wr4 .social{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;margin-top:18px}
+#wr4 .social a{text-decoration:underline}
+#wr4 .institutional-note{padding:18px;border-left:3px solid #79563d;background:#ebe5d9;font-size:13px;margin:0 6% 30px}
+#wr4 .institutional-note p{margin:4px 0}
+#wr4 .metrics{padding:26px 6%;background:#123d32;color:#f5f2eb;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+#wr4 .metrics strong{display:block;font:normal clamp(22px,4.5vw,37px) Georgia,serif}
+#wr4 .metrics span{font-size:11px;color:#d6e3d9;display:block;margin-top:5px}
+#wr4 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+#wr4 .tile{background:#fff;border:1px solid #dddfd5;border-radius:4px;overflow:hidden}
+#wr4 .cover{height:80px;background:#123d32;color:#fff;display:flex;align-items:center;justify-content:center;padding:10px;text-align:center;font:19px Georgia,serif;letter-spacing:1.3px}
+#wr4 .body{padding:17px}
+#wr4 .body p{font-size:12px}
+#wr4 .body h3{margin:8px 0}
+#wr4 .body a,#wr4 .project a{font-size:12px;text-decoration:underline}
+#wr4 .filters{display:flex;gap:7px;flex-wrap:wrap;margin:20px 0}
+#wr4 button{background:transparent;border:1px solid #a9b9ac;color:#123d32;border-radius:20px;padding:7px 12px;font-size:11px;cursor:pointer}
+#wr4 button.active{background:#123d32;color:white;border-color:#123d32}
+#wr4 .hidden{display:none}
+#wr4 .dark{background:#123d32;color:#f5f2eb}
+#wr4 .dark p{color:#dce7dd}
+#wr4 .dark .label{color:#bfd2c4}
+#wr4 .dark .service{border-top-color:#67877a}
+#wr4 .service{border-top:1px solid #aabbaa;padding:14px 0}
+#wr4 .service h3{margin:5px 0}
+#wr4 .service p{font-size:12px}
+#wr4 .project{padding:17px;border:1px solid #d1dcd0;background:#fff;margin:12px 0}
+#wr4 .project h3{margin:6px 0}
+#wr4 details{padding:15px 0;border-bottom:1px solid #d4dbd1}
+#wr4 summary{font:normal 19px Georgia,serif;cursor:pointer}
+#wr4 details p{font-size:13px}
+#wr4 footer{padding:37px 6%;background:#123d32;color:#f5f2eb}
+#wr4 footer p{color:#dce7dd}
+#wr4 footer a{color:#fff}
+@media(max-width:460px){#wr4 .hero,#wr4 .grid{grid-template-columns:1fr}#wr4 .portrait{max-width:210px}#wr4 nav{gap:10px}}
+
+html { background: #f5f2eb; scroll-padding-top: 1rem; }
+body { margin: 0; }
+#wr4 { font-size: 16px; border-radius: 0; }
+#wr4 > header, #wr4 > footer, #wr4 section, #wr4 .metrics {
+  padding-inline: max(6%, calc((100% - 1120px) / 2));
+}
+#wr4 .institutional-note { margin-inline: max(6%, calc((100% - 1120px) / 2)); }
+#wr4 section { padding-block: clamp(38px, 6vw, 74px); }
+#wr4 h1 { font-size: clamp(52px, 8vw, 102px); line-height: .94; }
+#wr4 h2 { font-size: clamp(32px, 4vw, 48px); }
+#wr4 .hero { grid-template-columns: 1.45fr 1fr; gap: clamp(18px, 6vw, 85px); align-items: center; }
+#wr4 .hero p { max-width: 54ch; }
+#wr4 .portrait { padding: 0; margin: 0; width: 100%; max-width: 440px; overflow: hidden; aspect-ratio: 1; }
+#wr4 .portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#wr4 nav, #wr4 .btn, #wr4 .social, #wr4 .body p, #wr4 .body a,
+#wr4 .project a, #wr4 .service p, #wr4 details p { font-size: .92rem; }
+#wr4 .body, #wr4 .project { padding: 22px; }
+#wr4 .grid { gap: 18px; }
+#wr4 .cover { height: 61px; }
+#wr4 button { min-height: 40px; font-size: .86rem; }
+#wr4 button:hover, #wr4 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+#wr4 :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+#wr4 [hidden] { display: none !important; }
+.sr-only { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+@media (max-width: 640px) {
+  #wr4 .hero, #wr4 .grid { grid-template-columns: 1fr; }
+  #wr4 .portrait { max-width: 340px; }
+}
+@media (max-width: 370px) { #wr4 .metrics { grid-template-columns: 1fr; } }
+
+#wr4 footer { position: relative; }
+#wr4 .contact-cat { position: absolute; right: max(6%, calc((100% - 1120px) / 2)); top: 28px; color: #dce7dd; }
+#wr4 footer h2 { padding-right: 38px; }
+#wr4 nav { align-items: center; }
+#wr4 .header-contact { display: inline-flex; min-height: 44px; align-items: center; padding: 0 16px; border-radius: 3px; background: #f5f2eb; color: #123d32; font-weight: bold; }
+#wr4 .header-contact:focus-visible { outline-color: #f5f2eb; }
+#wr4 .technical-link { text-decoration: underline; text-underline-offset: 3px; }
+
+#wr4 footer .social p { display: flex; flex-wrap: wrap; gap: 18px; margin: 0; }
+#wr4 dl dd { margin-bottom: 0.6em; }
+
+#wr4 h1 { max-width: 5em; }
+#wr4 #wr4about a[href="#wr4technical"] { text-decoration: underline; text-underline-offset: 3px; }
