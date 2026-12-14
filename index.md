@@ -34,9 +34,11 @@ Protocols · Governance · DeFi · Institutional Communications
 
 <!-- portfolio: WilliamRichter. -->
 
-I turn complex blockchain technologies into clear, research-led content that institutions, developers and communities can act on.
+I'm a researcher, writer and open-source contributor working at the intersection of blockchain technology, monetary systems and decentralised governance.
 
-My experience combines journalism, technical documentation, decentralised governance and high-stakes institutional communications for blockchain ecosystems.
+I combine journalistic curiosity, hands-on technical experience and institutional insight to make complex technologies understandable, actionable and relevant.
+
+**Building something worth explaining? Let's collaborate.**
 
 <!-- portfolio-slot -->
 
@@ -63,16 +65,24 @@ Most of my institutional work is covered by non-disclosure agreements. At a tech
 
 ## About
 
-I’m William Richter, a researcher and writer focused on how institutions adopt blockchain and financial technology. I help technology providers explain complex systems to the people who have to evaluate, build or govern them, from public-sector teams and central banks to developers and blockchain communities.
+I'm William Richter. I research, write about and work with technologies that challenge how we organise money, ownership and institutions.
 
-My strength is working out what each audience needs to know to make a decision. For a central bank evaluating a payment system, that might mean explaining how it fits with existing infrastructure. For a developer, it means making the technical requirements clear. For a community voting on a proposal, it means spelling out what would change and who would be affected.
+My background in journalism and blockchain ecosystem development has taught me to approach technology from multiple perspectives: how it works, why it matters, who benefits and what stands in the way of adoption.
+
+Professionally, I bridge the gap between technical innovation and institutional decision-making. I've worked on research, technical documentation, governance reporting, RFPs and confidential proposals for governments, central banks and international institutions. My strength lies in understanding what different audiences need to know to make informed decisions.
+
+I'm equally comfortable exploring monetary policy, examining a decentralised governance proposal or getting hands-on with software. I enjoy experimenting with technical tools, contributing to open-source projects and using AI-assisted development to turn ideas into working prototypes.
+
+I'm particularly interested in exploring how decentralised technologies can reshape monetary systems, financial sovereignty, digital ownership and the distribution of economic power.
+
+The question I keep coming back to is whether blockchain can fundamentally change the way institutions and individuals interact with money and power, or whether we are simply rebuilding existing systems with new technology. It's a question I intend to explore through my writing, research and technical projects.
+
+I'm open to collaborating with organisations, researchers and builders who value critical thinking, technical curiosity and meaningful innovation.
 
 I’m hands-on with technical tools. I enjoy figuring out how software works, testing workflows and contributing to open-source projects on GitHub. In my most recent role, I learned to use AI-assisted coding for rapid prototyping. [Explore my technical projects and contributions](#wr4technical).
 
-*[William to complete: I’m particularly interested in exploring how ______. The question I keep coming back to is ______, and it’s one I’d like to write about here.]*
-
-**Memberships**  
-SwissDAO · Association of Crypto Journalists and Researchers
+### **Memberships**  
+**[DAOSuisse](https://www.daosuisse.com/about-us)** · **[Association of Crypto Journalists and Researchers (ACJR)](https://www.acjr.network/abouttheacjr)**
 
 <!-- portfolio-slot -->
 
@@ -780,9 +790,9 @@ A cultural feature exploring Mercado de Sonora and its history and traditions.
 
 <!-- portfolio-slot -->
 
-<!-- portfolio: #OscarsSoWhite: The Film About “The Barbie” Shakes Up The Social Media -->
+<!-- portfolio: OscarsSoWhite: The Film About “The Barbie” Shakes Up The Social Media -->
 
-#OscarsSoWhite: The Film About “The Barbie” Shakes Up The Social Media
+OscarsSoWhite: The Film About “The Barbie” Shakes Up The Social Media
 
 <!-- portfolio-slot -->
 
@@ -842,21 +852,25 @@ Supertrends AG · Cultivated fats and food biotechnology.
 
 <!-- portfolio: Get in touch -->
 
-## Get in touch
+## Let's build something meaningful
 
-For research, writing, documentation or institutional communications enquiries.
+I'd like to hear from blockchain foundations, financial technology companies, research organisations and institutional teams working on the next generation of digital and financial infrastructure.
 
-*[William to complete: I’d like to hear from ______ about ______. Name the audiences and two or three kinds of assignments you most want to attract.]*
+I'm open to collaborating on research and thought leadership, technical and institutional documentation, governance communications and projects that explore the practical applications of decentralised technologies.
+
+Whether you're developing a new protocol, navigating institutional adoption or looking for someone who can bring clarity and critical thinking to complex ideas, let's talk.
+
+Have a project, a challenging question or an idea worth exploring? Get in touch.*
 
 <!-- portfolio-slot -->
 
 <!-- portfolio: Get in touch -->
 
-[ryan.rrr66@gmail.com](mailto:ryan.rrr66@gmail.com)  
+[E-Mail ↗](mailto:ryan.rrr66@gmail.com)  
 [LinkedIn ↗](https://www.linkedin.com/in/williamrichter-web3/)  
 [GitHub ↗](https://github.com/WRRicht3r)  
-[X (Twitter) · @catswithouthats ↗](https://x.com/catswithouthats)  
-[Telegram · @catswithouthats ↗](https://t.me/catswithouthats)
+[X (Twitter) ↗](https://x.com/catswithouthats)  
+[Telegram ↗](https://t.me/catswithouthats)
 
 <!-- portfolio-slot -->
 
