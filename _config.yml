@@ -1,5 +1,7 @@
 title: William Richter
+url: "https://wrricht3r.github.io"
+baseurl: ""
 markdown: kramdown
 kramdown:
   input: Kramdown
-exclude: [README.md]
+exclude: [README.md, AGENTS.md, Gemfile, Gemfile.lock]
