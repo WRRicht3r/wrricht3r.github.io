@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ page.description | escape }}">
+<title>{{ page.title | escape }} | William Richter</title>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/favicon.ico' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<style>
+#wr4 .publication{max-width:850px;margin:auto;padding:40px 24px;font-size:17px;overflow-wrap:anywhere}
+#wr4 .publication a{text-decoration:underline;text-underline-offset:3px}
+#wr4 .publication h1{font-size:clamp(34px,6vw,52px)}
+#wr4 .publication h2{margin-top:64px;scroll-margin-top:24px}
+#wr4 .publication h3{margin-top:32px}
+#wr4 .publication li{margin:8px 0}
+#wr4 .publication hr{border:0;border-top:1px solid #bdcabc;margin:56px 0}
+</style>
+</head>
+<body>
+<div id="wr4">
+<header><a class="logo" href="{{ '/' | relative_url }}">WR.</a><nav aria-label="Publication navigation"><a href="{{ '/' | relative_url }}#earlier-publications">← Back to portfolio</a></nav></header>
+<main class="publication">{{ content }}</main>
+</div>
+</body>
+</html>

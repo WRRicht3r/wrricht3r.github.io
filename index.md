@@ -244,30 +244,17 @@ Much of my technical documentation and work on RFP responses and tenders for gov
 
 <!-- portfolio-slot -->
 
-<!-- portfolio: Institutional case study · Draft for William -->
-
-Institutional case study · Draft for William
+Institutional thought leadership · World Economic Forum
 
 <!-- portfolio-slot -->
 
-<!-- portfolio: Institutional case study · Draft for William -->
+### Cambodia’s digital currency and lessons for central banks
 
-**[Working title]** Choose one project you can discuss in general terms, such as a CBDC proposal, a payments infrastructure project or a government tender.
+I ghostwrote an article for Makoto Takemiya, published by the World Economic Forum, examining Cambodia’s digital currency initiative and its implications for other central banks.
 
-**Audience and context**
-: [Who needed the document? Describe the type of institution and the project in terms you can share.]
+**Contribution:** Ghostwriting for Makoto Takemiya, the published author.
 
-**Decision or problem**
-: [What did the readers need to understand, assess or decide? What made that difficult?]
-
-**My contribution**
-: [What did you personally research, write, edit or coordinate? What did you do to make the material clearer or more useful?]
-
-**Outcome**
-: [What did the work help the audience assess or move forward? Include a concrete result if you can verify and share it.]
-
-
-[For the review, turn these answers into 100–150 words. Use client names, figures and project details only where cleared for sharing.]
+[Read the published article ↗](https://www.weforum.org/stories/2021/08/cambodias-digital-currency-ishowing-other-central-banks-the-way/)
 
 <!-- portfolio-slot -->
 
@@ -313,7 +300,6 @@ SORA Accounting
 
 Public documentation of network expenditure, infrastructure costs, financial accountability and ecosystem operations.
 
-*[My contribution: Which accounting records, reports or documentation did I personally prepare, edit or maintain?]*
 
 [Explore public accounting repository ↗](https://github.com/sora-xor/sora-accounting)
 
@@ -385,7 +371,6 @@ SORA · 2021–2025
 
 Drafting, editing and proofreading ecosystem updates, protocol announcements, educational articles and development reporting.
 
-*[My contribution: Which two or three pieces best show what I drafted, edited or reviewed? Add links and specify my role.]*
 
 [Explore the publication archive ↗](https://sora-xor.medium.com/)
 
@@ -541,18 +526,15 @@ I’ve spoken at crypto and Web3 events and contributed to community programmes,
 
 <!-- portfolio-slot -->
 
-<!-- portfolio: Selected appearances · Draft for William -->
-
-Selected appearances · Draft for William
+Selected appearances
 
 <!-- portfolio-slot -->
 
-<!-- portfolio: Selected appearances · Draft for William -->
-
-- **[Event or conference name]** · [City, country] · [Year]  
-  [Talk, panel or workshop title] · [Your role and what you covered] · [Event page, recording or slides]
-- **[Online event or community name]** · Virtual · [Year]  
-  [Session title and format] · [Your role and what you covered] · [Event page, recording or slides]
+- **Polkadot Safari** — Presented SORA to the event’s audience.
+- **Web Summit · Polkadot booth** — Presented SORA at the Polkadot booth.
+- **KAOS in BA · Polkadot Decoded Buenos Aires side event** — Presented SORA in Spanish.
+- **Ostschweizer Fachhochschule · Zurich** — Spoke about SORA to university students.
+- **Davos · During the World Economic Forum** — Spoke about SORA during the World Economic Forum in Davos.
 
 <!-- portfolio-slot -->
 
@@ -564,17 +546,15 @@ Apps, prototypes, websites and open-source work I’ve built or contributed to.
 
 <!-- portfolio-slot -->
 
-<!-- portfolio: Hands-on projects · Draft for William -->
-
-Hands-on projects · Draft for William
+Selected development projects
 
 <!-- portfolio-slot -->
 
-<!-- portfolio: Hands-on projects · Draft for William -->
+- **Polkamarkt:** Initial pallet implementation and setup for SORA, basic app features and logo design, contributed as open source to the community.
+- **Fearless Wallet Android:** Contributor and publisher of the 4.2.0 release.
+- **Fearless Wallet iOS:** Proposed CI, dependency and test infrastructure improvements in pull request #1297.
 
-- **[App or prototype name]** Who was it for, what did it do, and what did you build or test? [Demo or repository link]
-- **[Website or page name]** What did you create or improve, and which tools did you use? [Live page or source link]
-- **[Technical project or tool name]** What problem did it solve and what was your role? [Project or contribution link]
+Project details and source links follow below.
 
 <!-- portfolio-slot -->
 
@@ -584,45 +564,41 @@ Hands-on projects · Draft for William
 
 <!-- portfolio-slot -->
 
-<!-- portfolio: SORA 2 Network · Polkamarkt pallet -->
-
-Protocol contributions
+App development · SORA
 
 <!-- portfolio-slot -->
 
-<!-- portfolio: SORA 2 Network · Polkamarkt pallet -->
+### Polkamarkt
 
-### SORA 2 Network · Polkamarkt pallet
-
-Contributed to the SORA 2 Network repository, including work on the Polkamarkt pallet. I also opened a feature request outlining requirements for a spot exchange API that price aggregators could use.
-
-*[William to complete: Describe your role on the Polkamarkt pallet and link the relevant commit, pull request or issue.]*
+I built the initial version of the Polkamarkt pallet and configured it for the SORA network, created the logo and basic features, then contributed the project as open source to the SORA community.
 
 <!-- portfolio-slot -->
 
-<!-- portfolio: SORA 2 Network · Polkamarkt pallet -->
-
-[SORA 2 Network repository ↗](https://github.com/sora-xor/sora2-network)  
-[Polkamarkt pallet ↗](https://github.com/sora-xor/sora2-network/tree/master/pallets/polkamarkt)  
-[Spot Exchange API feature request ↗](https://github.com/sora-xor/sora2-network/issues/1295)
+[Visit Polkamarkt ↗](https://polkamarkt.com/)
+[View the contribution commit ↗](https://github.com/sora-xor/sora2-network/commit/903c13ccb2a6a0f427c516ce0d7da82b9c72dc67)
+[Explore the pallet ↗](https://github.com/sora-xor/sora2-network/tree/master/pallets/polkamarkt)
 
 <!-- portfolio-slot -->
 
-<!-- portfolio: Fearless Wallet for Android -->
-
-Open-source project
+Mobile development · Android & iOS
 
 <!-- portfolio-slot -->
 
-<!-- portfolio: Fearless Wallet for Android -->
+### Fearless Wallet for Android · Release 4.2.0
 
-### Fearless Wallet for Android
+I contributed to Fearless Wallet for Android and published the 4.2.0 release.
 
-Contributed to the open-source mobile wallet for Polkadot and Kusama.
+The release brings public TON send/receive support, Coinbase integration, refreshed pricing and asset synchronisation, and migration of WalletConnect flows to the Reown SDK. It also updates the Android toolchain and CI checks, improves staking refresh behaviour and TON connection validation, and addresses wallet initialisation and sr25519 account creation/import reliability.
 
-*[William to complete: Describe your contribution and add a link to the relevant commit, pull request or issue.]*
+[View the 4.2.0 release and full release notes ↗](https://github.com/soramitsu/fearless-Android/releases/tag/v4.2.0)
 
-[View the Fearless Wallet repository on GitHub ↗](https://github.com/soramitsu/fearless-Android)
+### Fearless Wallet for iOS · Build and test infrastructure
+
+My pull request #1297 proposes improvements to CI and dependency maintenance, including reproducible Swift Package Manager resolution, shared Xcode schemes, build fixes and updated test mocks and stubs for changing shared-library APIs. The work also covers optional Google key injection and gating FearlessKeys behind a build flag.
+
+**Status:** Submitted as an open pull request.
+
+[Review the iOS contribution ↗](https://github.com/soramitsu/fearless-iOS/pull/1297)
 
 <!-- portfolio-slot -->
 
@@ -752,6 +728,8 @@ Konbini · Culture
 
 Reporting on an exhibition exploring Frida Kahlo's life through photographs, documents and archival objects.
 
+[Read the full article ↗]({{ '/publications/' | relative_url }}#frida-kahlo)
+
 <!-- portfolio-slot -->
 
 <!-- portfolio: Everything You Ever Wanted To Know About El Chapo Guzmán -->
@@ -769,6 +747,8 @@ Konbini · Current affairs
 <!-- portfolio: Everything You Ever Wanted To Know About El Chapo Guzmán -->
 
 A journalistic profile exploring a prominent subject in Mexican and international news.
+
+[Read the full article ↗]({{ '/publications/' | relative_url }}#el-chapo)
 
 <!-- portfolio-slot -->
 
@@ -788,6 +768,8 @@ Konbini · Culture & society
 
 A cultural feature exploring Mercado de Sonora and its history and traditions.
 
+[Read the full article ↗]({{ '/publications/' | relative_url }}#witchcraft-market)
+
 <!-- portfolio-slot -->
 
 <!-- portfolio: OscarsSoWhite: The Film About “The Barbie” Shakes Up The Social Media -->
@@ -805,6 +787,8 @@ Konbini · Media & film
 <!-- portfolio: #OscarsSoWhite: The Film About “The Barbie” Shakes Up The Social Media -->
 
 Editorial coverage of public debate around representation and casting in Hollywood.
+
+[Read the full article ↗]({{ '/publications/' | relative_url }}#oscars-so-white)
 
 <!-- portfolio-slot -->
 
@@ -824,6 +808,8 @@ Konbini · Technology
 
 Reporting on wearable accessibility technology developed by researchers in Mexico.
 
+[Read the full article ↗]({{ '/publications/' | relative_url }}#sign-language-glove)
+
 <!-- portfolio-slot -->
 
 <!-- portfolio: Meat Locally Produced… In Your Own Kitchen -->
@@ -836,6 +822,8 @@ Meat Locally Produced… In Your Own Kitchen
 
 Supertrends AG · Cultivated meat and local food production.
 
+[Read the full article ↗]({{ '/publications/' | relative_url }}#locally-produced-meat)
+
 <!-- portfolio-slot -->
 
 <!-- portfolio: Cultured Fats for Food -->
@@ -847,6 +835,8 @@ Cultured Fats for Food
 <!-- portfolio: Cultured Fats for Food -->
 
 Supertrends AG · Cultivated fats and food biotechnology.
+
+[Read the full article ↗]({{ '/publications/' | relative_url }}#cultured-fats)
 
 <!-- portfolio-slot -->
 
