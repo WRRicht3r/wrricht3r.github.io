@@ -43,13 +43,12 @@ Jekyll automatically rebuilds the website when changes are saved. Refresh your b
 
 The production URL is https://wrricht3r.github.io/.
 
-In repository Settings → Pages, select **GitHub Actions** as the build source.
-If the github-pages environment restricts deployment branches, allow
-`deploy/github-pages`.
+GitHub Pages uses GitHub Actions. Only the main branch may deploy to the
+github-pages environment. Pull requests build without deploying; merging a
+pull request into main triggers the production build and deployment.
 
-Pushes to `deploy/github-pages` build and deploy the site through
-`.github/workflows/pages.yml`. Pull requests build without deploying.
-Make future changes on a new branch, review them, then merge into the deployment
-branch. Do not push directly to main.
+Make changes on a new branch and submit a pull request with signed commits.
+All files are owned by @WRRicht3r in .github/CODEOWNERS.
+Do not push directly to main.
 
 Validate locally with `JEKYLL_ENV=production bundle exec jekyll build`.
