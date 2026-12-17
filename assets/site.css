@@ -98,3 +98,30 @@ body { margin: 0; }
 
 #wr4 h1 { max-width: 5em; }
 #wr4 #wr4about a[href="#wr4technical"] { text-decoration: underline; text-underline-offset: 3px; }
+
+#wr4 .hero h1 { max-width: none; }
+#wr4 .proof { background: #123d32; color: #f5f2eb; padding-block: 24px; }
+#wr4 .proof-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+#wr4 .proof-item strong { display: block; font: normal clamp(20px, 3vw, 30px) Georgia, serif; }
+#wr4 .proof-item span { display: block; margin-top: 4px; color: #d6e3d9; font-size: .86rem; }
+#wr4 .nda-note { margin: 22px 0 0; color: #d6e3d9; font-size: .9rem; }
+#wr4 .section-intro { max-width: 66ch; margin: 0 0 24px; }
+#wr4 .expertise-area { padding: 28px 0 0; border-top: 1px solid #aabbaa; }
+#wr4 .expertise-area h3 { font-size: 26px; }
+#wr4 .evidence-grid { margin: 18px 0 30px; }
+#wr4 .evidence-card h4 { margin: 8px 0; font: normal 20px/1.2 Georgia, serif; }
+#wr4 .evidence-card .label { min-height: 1.4em; }
+#wr4 .article-list { margin-top: 30px; }
+#wr4 .article-list .grid { margin-top: 15px; }
+#wr4 .technical-section { background: #e4ebe0; }
+#wr4 .technical-item { padding: 18px 0; border-top: 1px solid #aabbaa; }
+#wr4 .technical-item h3 { margin: 4px 0 8px; }
+#wr4 .technical-links { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 8px; }
+#wr4 .technical-links a, #wr4 .about-section a { text-decoration: underline; text-underline-offset: 3px; }
+#wr4 .about-section { background: #fff; }
+#wr4 .about-section p { max-width: 72ch; }
+#wr4 .skip-link { position: absolute; top: -100px; left: 12px; z-index: 10; padding: 10px 14px; background: #fff; color: #123d32; }
+#wr4 .skip-link:focus { top: 12px; }
+@media (max-width: 760px) {
+  #wr4 .proof-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

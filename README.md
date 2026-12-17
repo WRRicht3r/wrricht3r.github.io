@@ -61,3 +61,9 @@ an exception limited only to PRs authored by the owner.
 Do not push directly to main.
 
 Validate locally with `JEKYLL_ENV=production bundle exec jekyll build`.
+
+## Pull requests with GitHub CLI
+
+Install GitHub CLI with `brew install gh`, then authenticate with `gh auth login`.
+After committing signed changes and pushing the branch, create a pull request
+with `gh pr create --fill`. Use `gh pr view` to review its state and checks.
