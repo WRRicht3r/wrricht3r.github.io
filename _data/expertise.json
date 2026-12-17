@@ -1,0 +1,134 @@
+[
+  {
+    "title": "Enterprise blockchain & digital finance",
+    "cards": [
+      {
+        "title": "Enterprise work at Soramitsu",
+        "source": "Soramitsu · confidential engagements",
+        "description": "Supported enterprise blockchain proposals and documentation for public-sector and financial institutions across CBDCs, payments and financial infrastructure.",
+        "url": "#contact",
+        "link_label": "Discuss relevant experience ↗"
+      },
+      {
+        "title": "Bakong and central-bank digital currencies",
+        "source": "World Economic Forum",
+        "description": "Explained Cambodia’s Bakong digital currency initiative and the lessons it may offer other central banks.",
+        "url": "https://www.weforum.org/stories/2021/08/cambodias-digital-currency-ishowing-other-central-banks-the-way/",
+        "link_label": "Read the WEF article ↗"
+      },
+      {
+        "title": "Tokenised crop receipts",
+        "source": "NGO project · SORA Presto pallet",
+        "description": "Helped shape and oversee an NGO project exploring crop-receipt tokenisation on SORA.",
+        "url": "https://github.com/sora-xor/sora2-network/tree/master/pallets/presto",
+        "link_label": "Explore the Presto pallet ↗"
+      },
+      {
+        "title": "CBDC and payment-system proposals",
+        "source": "Soramitsu · confidential engagements",
+        "description": "Developed technical proposals, RFP responses and tender documentation for digital-currency and financial-infrastructure work.",
+        "url": "#contact",
+        "link_label": "Discuss relevant experience ↗"
+      }
+    ]
+  },
+  {
+    "title": "Proposals & project delivery",
+    "cards": [
+      {
+        "title": "RFP and tender responses",
+        "source": "Soramitsu · institutional work",
+        "description": "Worked with technical teams to turn complex blockchain solutions into clear, structured institutional proposals.",
+        "url": "#contact",
+        "link_label": "Discuss relevant experience ↗"
+      },
+      {
+        "title": "Presto project brief and award",
+        "source": "SORA network · Presto pallet",
+        "description": "Edited the project brief with the development team after the information sessions; the team went on to win the project.",
+        "url": "https://github.com/sora-xor/sora2-network/tree/master/pallets/presto",
+        "link_label": "View the project repository ↗"
+      },
+      {
+        "title": "Milestone oversight and reporting",
+        "source": "SORA ecosystem · 40+ community memoranda",
+        "description": "Oversaw milestone reporting associated with more than $500,000 in payouts and helped document delivery for stakeholders.",
+        "url": "https://github.com/sora-xor/sora-accounting",
+        "link_label": "Explore public accounting records ↗"
+      },
+      {
+        "title": "Results presentation and findings",
+        "source": "NGO project · SORA Presto pallet",
+        "description": "Presented the project results and documented findings in a report both parties were satisfied with.",
+        "url": "https://github.com/sora-xor/sora2-network/tree/master/pallets/presto",
+        "link_label": "View the project repository ↗"
+      }
+    ]
+  },
+  {
+    "title": "Governance & accountability",
+    "cards": [
+      {
+        "title": "SORA Accounting",
+        "source": "Public open-source repository",
+        "description": "Communicated network expenditure, infrastructure costs and ecosystem operations through public accounting documentation.",
+        "url": "https://github.com/sora-xor/sora-accounting",
+        "link_label": "Explore SORA Accounting ↗"
+      },
+      {
+        "title": "SORA development proposals",
+        "source": "SORA RFP repository",
+        "description": "Explained how community proposals and requests for proposals support the network’s development process.",
+        "url": "https://hackernoon.com/power-of-proposals-understanding-soras-decentralized-development-process",
+        "link_label": "Read the proposal-process article ↗"
+      },
+      {
+        "title": "The Token Bonding Curve Dollar",
+        "source": "SORA · educational article",
+        "description": "Made the TBCD and its role in the SORA economic model accessible to ecosystem readers.",
+        "url": "https://medium.com/sora-xor/understanding-the-tbcd-and-its-role-in-the-sora-ecosystem-85406048ab3d",
+        "link_label": "Read the article ↗"
+      },
+      {
+        "title": "XOR on a balance sheet",
+        "source": "SORA · governance referendum",
+        "description": "Communicated a proposed financial strategy and the associated community referendum.",
+        "url": "https://medium.com/sora-xor/lets-earn-some-yield-by-putting-xor-on-a-balance-sheet-ef7d6b0fa396",
+        "link_label": "Read the article ↗"
+      }
+    ]
+  },
+  {
+    "title": "Research, writing & editorial",
+    "cards": [
+      {
+        "title": "Ghostwriting for the World Economic Forum",
+        "source": "Published under Makoto Takemiya’s name",
+        "description": "Researched and ghostwrote an article on Cambodia’s digital currency and what it could mean for other central banks.",
+        "url": "https://www.weforum.org/stories/2021/08/cambodias-digital-currency-ishowing-other-central-banks-the-way/",
+        "link_label": "Read the WEF article ↗"
+      },
+      {
+        "title": "HackerNoon essays and interviews",
+        "source": "Six published stories",
+        "description": "Writing on crypto communities, monetary functions, token distribution, parachain crowdloans and SORA governance.",
+        "url": "https://hackernoon.com/u/willrrr",
+        "link_label": "View HackerNoon profile ↗"
+      },
+      {
+        "title": "Medium essays on NFTs",
+        "source": "William Richter · English and Spanish",
+        "description": "Personal essays introducing NFTs, digital collectibles and the creator opportunities they can support.",
+        "url": "https://wrrichter.medium.com/",
+        "link_label": "View Medium profile ↗"
+      },
+      {
+        "title": "Earlier journalism",
+        "source": "Culture, technology and food reporting",
+        "description": "Earlier editorial work includes reporting on Mexican culture, accessibility technology and food innovation.",
+        "url": "/publications/",
+        "link_label": "Read the publication archive ↗"
+      }
+    ]
+  }
+]
