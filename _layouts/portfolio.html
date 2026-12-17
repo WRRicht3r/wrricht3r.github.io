@@ -147,6 +147,26 @@
 <article class="tile" data-cat="science"><div class="cover" style="background:#79563d">{{ portfolio_blocks[59] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>
 <div class="body">
 <div class="label">{{ portfolio_blocks[60] | remove_first: "<p>" | remove_first: "</p>" | strip }}</div>{{ portfolio_blocks[61] }}</div></article>
+{% for story in site.data.medium %}
+<article class="tile" data-cat="{{ story.category }}">
+<div class="cover" style="background:#dce6d9;color:#123d32">MEDIUM · WEB3</div>
+<div class="body">
+<div class="label">Medium · {{ story.date }}</div>
+<h3>{{ story.title | escape }}</h3>
+<p>{{ story.description | escape }}</p>
+<p><a href="{{ story.url }}" target="_blank" rel="noopener noreferrer">Read article ↗</a></p>
+</div></article>
+{% endfor %}
+{% for project in site.data.projects %}
+<article class="tile" data-cat="{{ project.category }}">
+<div class="cover" style="background:#123d32;color:#fff">{{ project.cover | escape }}</div>
+<div class="body">
+<div class="label">{{ project.label | escape }}</div>
+<h3>{{ project.title | escape }}</h3>
+<p>{{ project.description | escape }}</p>
+<p><a href="{{ project.url }}" target="_blank" rel="noopener noreferrer">{{ project.link_label | escape }}</a></p>
+</div></article>
+{% endfor %}
 </div>
 </section>
 
