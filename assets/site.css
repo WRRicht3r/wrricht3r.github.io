@@ -102,7 +102,8 @@ body { margin: 0; }
 
 #wr4 .hero h1 { max-width: none; }
 #wr4 .proof { background: #123d32; color: #f5f2eb; padding-block: 24px; }
-#wr4 .proof-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+#wr4 .proof-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+#wr4 .proof-item { min-height: 100%; padding: 16px 18px; border: 1px solid rgba(214, 227, 217, .38); border-radius: 4px; }
 #wr4 .proof-item strong { display: block; font: normal clamp(20px, 3vw, 30px) Georgia, serif; }
 #wr4 .proof-item span { display: block; margin-top: 4px; color: #d6e3d9; font-size: .86rem; }
 #wr4 .nda-note { margin: 22px 0 0; color: #d6e3d9; font-size: .9rem; }

@@ -12,18 +12,24 @@ The portfolio highlights my experience in:
 - Open-source projects and technical documentation
 - Public speaking, workshops, and industry engagement
 
-## Viewing the Website Locally
+## Previewing Changes Before a Pull Request
 
-From the repository's root directory, run:
+From the repository root, start the local preview:
 
 ```bash
-bundle install
-bundle exec jekyll serve --host 127.0.0.1
+bash scripts/preview.sh
 ```
 
-Open the website in your browser:
+Open the page in a browser at:
 
-[http://localhost:4000](http://localhost:4000)
+[http://127.0.0.1:4000](http://127.0.0.1:4000)
+
+The preview renders the current branch and refreshes when Jekyll rebuilds after
+file changes. Review the page at desktop and mobile widths, then stop the server
+with `Ctrl+C` before opening a pull request. Install dependencies first with
+`bundle install` if needed. If port 4000 is already in use, choose another port,
+for example `JEKYLL_PORT=4001 bash scripts/preview.sh`, and open that port in
+your browser.
 
 ## Editing the Website
 
@@ -60,7 +66,7 @@ an exception limited only to PRs authored by the owner.
 
 Do not push directly to main.
 
-Validate locally with `JEKYLL_ENV=production bundle exec jekyll build`.
+Validate production output locally with `JEKYLL_ENV=production bundle exec jekyll build`.
 
 ## Pull requests with GitHub CLI
 
