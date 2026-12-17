@@ -48,7 +48,16 @@ github-pages environment. Pull requests build without deploying; merging a
 pull request into main triggers the production build and deployment.
 
 Make changes on a new branch and submit a pull request with signed commits.
-All files are owned by @WRRicht3r in .github/CODEOWNERS.
+All files are owned by @WRRicht3r in .github/CODEOWNERS. The main branch
+requires signed commits, the build status check, resolved conversations, and
+one approval through the active “Owner review for main” ruleset.
+
+The ruleset gives the owner account a pull-request-only bypass for its review
+requirement. The exception is account based: the owner can merge a PR without
+an approval, whether or not they authored it. Signed commits, build checks,
+and the other classic branch protections still apply. GitHub does not offer
+an exception limited only to PRs authored by the owner.
+
 Do not push directly to main.
 
 Validate locally with `JEKYLL_ENV=production bundle exec jekyll build`.
