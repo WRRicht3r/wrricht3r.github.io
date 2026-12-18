@@ -2,14 +2,21 @@
 layout: publication
 title: Earlier publications
 permalink: /publications/
-description: Full texts of William Richter’s earlier publications for Konbini and Supertrends AG.
+description: Full texts and selected essays from William Richter’s publication archive.
 ---
 
 # Earlier publications
+{: #earlier-journalism }
 
 By William Richter
 
 Archived texts from my publication portfolio. References to current events and forecasts reflect the articles as written.
+
+## Selected Medium essays on NFTs
+
+- [NFT, The New Collectible](https://wrrichter.medium.com/nft-the-new-collectible-ec2a8a211a14). I argued that NFTs retain value through their distinct identities.
+- [NFT para chavos](https://wrrichter.medium.com/nft-para-chavos-aadd3e2c1a92). I introduced NFTs to young Spanish-speaking readers as a tool for artists and creators.
+- [NFT and Friends](https://wrrichter.medium.com/nft-and-friends-35b051c6e6c9). I introduced digital collectibles beyond the headline sale of Jack Dorsey’s first tweet.
 
 - [‘Echoes of Ink and Paper’: Frida Kahlo from the Inside](#frida-kahlo)
 - [Everything You Ever Wanted To Know About El Chapo Guzmán](#el-chapo)

@@ -1,0 +1,78 @@
+[
+  {
+    "title": "Institutional and digital finance",
+    "cards": [
+      {
+        "source": "Soramitsu · confidential engagements",
+        "title": "CBDC and payment-system proposals",
+        "description": "I prepared CBDC and payment-system proposals for central banks and financial institutions at Soramitsu.",
+        "url": "#contact",
+        "link_label": "Discuss relevant experience ↗"
+      },
+      {
+        "source": "Ghostwriter, published under Makoto Takemiya’s name",
+        "title": "Bakong and central-bank digital currencies",
+        "description": "I explained Cambodia’s Bakong initiative and its relevance to central banks.",
+        "url": "https://www.weforum.org/stories/2021/08/cambodias-digital-currency-ishowing-other-central-banks-the-way/",
+        "link_label": "Read the WEF article ↗"
+      },
+      {
+        "source": "Public documentation",
+        "title": "SORA Accounting",
+        "description": "I documented network expenditure, infrastructure costs and ecosystem operations in public records.",
+        "url": "https://github.com/sora-xor/sora-accounting",
+        "link_label": "Explore SORA Accounting ↗"
+      }
+    ]
+  },
+  {
+    "title": "Governance and reporting",
+    "cards": [
+      {
+        "source": "40+ community memoranda",
+        "title": "Multi-million milestone reporting",
+        "description": "I reported multi-million milestone payouts across more than 40 SORA community memoranda."
+      },
+      {
+        "source": "SORA governance",
+        "title": "SORA development proposals",
+        "description": "I explained the SORA community proposal and RFP process for an international audience.",
+        "url": "https://hackernoon.com/power-of-proposals-understanding-soras-decentralized-development-process",
+        "link_label": "Read the proposal-process article ↗"
+      },
+      {
+        "source": "SORA referendum",
+        "title": "XOR on a balance sheet",
+        "description": "I covered a referendum proposing to put XOR on a balance sheet to earn yield.",
+        "url": "https://medium.com/sora-xor/lets-earn-some-yield-by-putting-xor-on-a-balance-sheet-ef7d6b0fa396",
+        "link_label": "Read the referendum article ↗"
+      }
+    ]
+  },
+  {
+    "title": "Research and writing",
+    "cards": [
+      {
+        "source": "Six published stories",
+        "title": "HackerNoon profile",
+        "description": "I write about crypto communities, monetary functions, token distribution, crowdloans and SORA governance.",
+        "url": "https://hackernoon.com/u/willrrr",
+        "link_label": "View my HackerNoon profile ↗"
+      },
+      {
+        "source": "SORA explainer",
+        "title": "The Token Bonding Curve Dollar",
+        "description": "I explained the Token Bonding Curve Dollar and its role in the SORA economy.",
+        "url": "https://medium.com/sora-xor/understanding-the-tbcd-and-its-role-in-the-sora-ecosystem-85406048ab3d",
+        "link_label": "Read the TBCD explainer ↗"
+      },
+      {
+        "source": "Culture, technology and food reporting",
+        "title": "Earlier journalism",
+        "description": "I reported on Mexican culture, accessibility technology and food innovation early in my career.",
+        "url": "/publications/#earlier-journalism",
+        "link_label": "Read the publication archive ↗"
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Hyperledger Iroha documentation maintainer",
+    "description": "I maintain Iroha docs and contribute to hyperledger-iroha/iroha-docs, including the 2026 Fujiwara testnet tutorial.",
+    "links": [
+      {"label": "Maintainers · MAINTAINERS.md ↗", "url": "https://github.com/hyperledger-iroha/iroha/blob/main/MAINTAINERS.md"},
+      {"label": "Fujiwara testnet tutorial ↗", "url": "https://github.com/hyperledger-iroha/iroha-docs/issues?q=author%3AWRRicht3r"}
+    ]
+  },
+  {
+    "title": "Fearless Wallet 4.2.0",
+    "description": "I contributed Android 15 readiness, TON wallet support and the Reown WalletConnect migration in version 4.2.0.",
+    "links": [
+      {"label": "Release notes ↗", "url": "https://github.com/soramitsu/fearless-Android/releases/tag/v4.2.0"}
+    ]
+  },
+  {
+    "title": "Polkamarkt",
+    "description": "I built the initial pallet and SORA setup, designed the logo, and contributed basic features to the open-source community.",
+    "links": [
+      {"label": "Visit Polkamarkt ↗", "url": "https://polkamarkt.com/"},
+      {"label": "Contribution commit ↗", "url": "https://github.com/sora-xor/sora2-network/commit/903c13ccb2a6a0f427c516ce0d7da82b9c72dc67"}
+    ]
+  },
+  {
+    "title": "Linux Foundation certificates",
+    "description": "I earned certificates in technical documentation, developer documentation and blockchain fundamentals.",
+    "badges": [
+      {"code": "LFC111", "name": "Open Source Technical Documentation Essentials"},
+      {"code": "LFC112", "name": "Creating Effective Documentation for Developers"},
+      {"code": "LFS170", "name": "Blockchain: Understanding Its Uses and Implications"}
+    ]
+  }
+]
