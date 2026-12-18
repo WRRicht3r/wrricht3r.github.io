@@ -1,6 +1,6 @@
 [
-  {"value": "Bakong", "label": "CBDC research and writing"},
+  {"value": "Soramitsu", "label": "CBDC and payment-system proposals for central banks"},
+  {"value": "Presto", "label": "NGO tokenisation project, brief to delivery"},
   {"value": "Hyperledger Iroha", "label": "Documentation maintainer"},
-  {"value": "World Economic Forum", "label": "Published contributor"},
-  {"value": "$500K+", "label": "Governance milestone reporting"}
+  {"value": "$500K+", "label": "Milestone payouts reported"}
 ]
