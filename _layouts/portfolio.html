@@ -66,7 +66,7 @@
   <section class="section featured" id="work">
     <div class="container">
       <div class="label">Featured case study</div>
-      <h2>Presto · tokenised crop receipts</h2>
+      <h2>Presto · Tokenised Crop Receipts</h2>
       <ol class="step-grid">
         {% for step in site.data.presto_steps %}
         <li class="card step-card">
@@ -92,6 +92,9 @@
             <div class="label">{{ card.source | escape }}</div>
             <h4>{{ card.title | escape }}</h4>
             <p>{{ card.description | escape }}</p>
+            {% for link in card.links %}
+            <a class="text-link" href="{{ link.url | escape }}" target="_blank" rel="noopener noreferrer">{{ link.label | escape }}</a>
+            {% endfor %}
             {% if card.url %}
               {% assign card_prefix = card.url | slice: 0, 4 %}
               {% if card_prefix == 'http' %}
@@ -112,7 +115,7 @@
     <div class="container">
       <div class="label">Projects and credentials</div>
       <h2>Open source</h2>
-      <div class="card-grid open-source-grid">
+      <div class="card-grid">
         {% for item in site.data.open_source %}
         <article class="card open-source-card">
           <h3>{{ item.title | escape }}</h3>

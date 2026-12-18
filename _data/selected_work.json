@@ -17,11 +17,19 @@
         "link_label": "Read the WEF article ↗"
       },
       {
-        "source": "Public documentation",
-        "title": "SORA Ecosystem Updates",
-        "description": "I combined developer updates with milestone reports to explain project progress and how features like SORA Card swaps worked.",
-        "url": "https://medium.com/sora-xor/sora-ecosystem-updates-88-june-33-2025-01ffc03a468b",
-        "link_label": "Read update #88 ↗"
+        "source": "Documentation maintainer",
+        "title": "Hyperledger Iroha",
+        "description": "I maintain Hyperledger Iroha documentation and contributed to the 2026 Fujiwara testnet tutorial.",
+        "links": [
+          {
+            "label": "View maintainers ↗",
+            "url": "https://github.com/hyperledger-iroha/iroha/blob/main/MAINTAINERS.md"
+          },
+          {
+            "label": "View documentation contributions ↗",
+            "url": "https://github.com/hyperledger-iroha/iroha-docs/issues?q=author%3AWRRicht3r"
+          }
+        ]
       }
     ]
   },
@@ -55,11 +63,11 @@
     "title": "Research and writing",
     "cards": [
       {
-        "source": "Six published stories",
-        "title": "HackerNoon profile",
-        "description": "I write about crypto communities, monetary functions, token distribution, crowdloans and SORA governance.",
-        "url": "https://hackernoon.com/u/willrrr",
-        "link_label": "View my HackerNoon profile ↗"
+        "source": "Public documentation",
+        "title": "SORA Ecosystem Updates",
+        "description": "I combined developer updates with milestone reports to explain project progress and how features like SORA Card swaps worked.",
+        "url": "https://medium.com/sora-xor/sora-ecosystem-updates-88-june-33-2025-01ffc03a468b",
+        "link_label": "Read update #88 ↗"
       },
       {
         "source": "SORA explainer",
