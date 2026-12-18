@@ -43,11 +43,11 @@
         "link_label": "Read the proposal-process article ↗"
       },
       {
-        "source": "SORA referendum",
-        "title": "XOR on a balance sheet",
-        "description": "I covered a referendum proposing to put XOR on a balance sheet to earn yield.",
-        "url": "https://medium.com/sora-xor/lets-earn-some-yield-by-putting-xor-on-a-balance-sheet-ef7d6b0fa396",
-        "link_label": "Read the referendum article ↗"
+        "source": "Blockchain education",
+        "title": "Introduction to DeFi and the SORA Academy",
+        "description": "I explained how decentralised finance works and introduced readers to the SORA Academy.",
+        "url": "https://medium.com/sora-xor/introduction-to-defi-and-the-sora-academy-c0a4d98ccd12",
+        "link_label": "Read the introduction ↗"
       }
     ]
   },
