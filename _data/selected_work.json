@@ -17,11 +17,19 @@
         "link_label": "Read the WEF article ↗"
       },
       {
-        "source": "Public documentation",
-        "title": "SORA Accounting",
-        "description": "I documented network expenditure, infrastructure costs and ecosystem operations in public records.",
-        "url": "https://github.com/sora-xor/sora-accounting",
-        "link_label": "Explore SORA Accounting ↗"
+        "source": "Documentation maintainer",
+        "title": "Hyperledger Iroha",
+        "description": "I maintain Hyperledger Iroha documentation and contributed to the 2026 Fujiwara testnet tutorial.",
+        "links": [
+          {
+            "label": "View maintainers ↗",
+            "url": "https://github.com/hyperledger-iroha/iroha/blob/main/MAINTAINERS.md"
+          },
+          {
+            "label": "View documentation contributions ↗",
+            "url": "https://github.com/hyperledger-iroha/iroha-docs/issues?q=author%3AWRRicht3r"
+          }
+        ]
       }
     ]
   },
@@ -31,7 +39,9 @@
       {
         "source": "40+ community memoranda",
         "title": "Multi-million milestone reporting",
-        "description": "I reported multi-million milestone payouts across more than 40 SORA community memoranda."
+        "description": "I reported multi-million milestone payouts across more than 40 SORA community memoranda.",
+        "url": "https://github.com/sora-xor/sora-accounting",
+        "link_label": "Explore SORA Accounting ↗"
       },
       {
         "source": "SORA governance",
@@ -41,11 +51,11 @@
         "link_label": "Read the proposal-process article ↗"
       },
       {
-        "source": "SORA referendum",
-        "title": "XOR on a balance sheet",
-        "description": "I covered a referendum proposing to put XOR on a balance sheet to earn yield.",
-        "url": "https://medium.com/sora-xor/lets-earn-some-yield-by-putting-xor-on-a-balance-sheet-ef7d6b0fa396",
-        "link_label": "Read the referendum article ↗"
+        "source": "Blockchain education",
+        "title": "Introduction to DeFi and the SORA Academy",
+        "description": "I explained how decentralised finance works and introduced readers to the SORA Academy.",
+        "url": "https://medium.com/sora-xor/introduction-to-defi-and-the-sora-academy-c0a4d98ccd12",
+        "link_label": "Read the introduction ↗"
       }
     ]
   },
@@ -53,18 +63,18 @@
     "title": "Research and writing",
     "cards": [
       {
-        "source": "Six published stories",
-        "title": "HackerNoon profile",
-        "description": "I write about crypto communities, monetary functions, token distribution, crowdloans and SORA governance.",
-        "url": "https://hackernoon.com/u/willrrr",
-        "link_label": "View my HackerNoon profile ↗"
+        "source": "Public documentation",
+        "title": "SORA Ecosystem Updates",
+        "description": "I combined developer updates with milestone reports to explain project progress and how features like SORA Card swaps worked.",
+        "url": "https://medium.com/sora-xor/sora-ecosystem-updates-88-june-33-2025-01ffc03a468b",
+        "link_label": "Read update #88 ↗"
       },
       {
         "source": "SORA explainer",
-        "title": "The Token Bonding Curve Dollar",
-        "description": "I explained the Token Bonding Curve Dollar and its role in the SORA economy.",
-        "url": "https://medium.com/sora-xor/understanding-the-tbcd-and-its-role-in-the-sora-ecosystem-85406048ab3d",
-        "link_label": "Read the TBCD explainer ↗"
+        "title": "Introducing XSTUSD, a SORA stablecoin for the Polkadot ecosystem",
+        "description": "I explained how SORA’s first synthetic asset tracked the value of DAI.",
+        "url": "https://medium.com/sora-xor/introducing-xstusd-a-stablecoin-on-sora-for-polkadot-ecosystem-public-testing-a3861c13643e",
+        "link_label": "Read the XSTUSD explainer ↗"
       },
       {
         "source": "Culture, technology and food reporting",

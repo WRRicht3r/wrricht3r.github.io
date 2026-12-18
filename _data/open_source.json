@@ -1,13 +1,5 @@
 [
   {
-    "title": "Hyperledger Iroha documentation maintainer",
-    "description": "I maintain Iroha docs and contribute to hyperledger-iroha/iroha-docs, including the 2026 Fujiwara testnet tutorial.",
-    "links": [
-      {"label": "Maintainers · MAINTAINERS.md ↗", "url": "https://github.com/hyperledger-iroha/iroha/blob/main/MAINTAINERS.md"},
-      {"label": "Fujiwara testnet tutorial ↗", "url": "https://github.com/hyperledger-iroha/iroha-docs/issues?q=author%3AWRRicht3r"}
-    ]
-  },
-  {
     "title": "Fearless Wallet 4.2.0",
     "description": "I contributed Android 15 readiness, TON wallet support and the Reown WalletConnect migration in version 4.2.0.",
     "links": [

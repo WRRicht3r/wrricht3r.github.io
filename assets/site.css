@@ -73,7 +73,6 @@ body { margin: 0; }
 #wr4 .work-card .text-link { margin-top: auto; padding-top: 16px; }
 #wr4 .work-card p { flex: 1; }
 #wr4 .open-source { background: var(--green-soft); }
-#wr4 .open-source-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #wr4 .open-source-card h3 { margin-bottom: 16px; }
 #wr4 .open-source-card .text-link { display: table; }
 #wr4 .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
@@ -119,7 +118,6 @@ body { margin: 0; }
   #wr4 .hero-grid { grid-template-columns: 1fr; gap: 24px; }
   #wr4 .portrait { max-width: 400px; justify-self: start; }
   #wr4 .step-grid,
-  #wr4 .card-grid,
-  #wr4 .open-source-grid { grid-template-columns: 1fr; }
+  #wr4 .card-grid { grid-template-columns: 1fr; }
   #wr4 .proof-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
