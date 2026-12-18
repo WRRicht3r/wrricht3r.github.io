@@ -18,10 +18,10 @@
       },
       {
         "source": "Public documentation",
-        "title": "SORA Accounting",
-        "description": "I documented network expenditure, infrastructure costs and ecosystem operations in public records.",
-        "url": "https://github.com/sora-xor/sora-accounting",
-        "link_label": "Explore SORA Accounting ↗"
+        "title": "SORA Ecosystem Updates",
+        "description": "I combined developer updates with milestone reports to explain project progress and how features like SORA Card swaps worked.",
+        "url": "https://medium.com/sora-xor/sora-ecosystem-updates-88-june-33-2025-01ffc03a468b",
+        "link_label": "Read update #88 ↗"
       }
     ]
   },
@@ -31,7 +31,9 @@
       {
         "source": "40+ community memoranda",
         "title": "Multi-million milestone reporting",
-        "description": "I reported multi-million milestone payouts across more than 40 SORA community memoranda."
+        "description": "I reported multi-million milestone payouts across more than 40 SORA community memoranda.",
+        "url": "https://github.com/sora-xor/sora-accounting",
+        "link_label": "Explore SORA Accounting ↗"
       },
       {
         "source": "SORA governance",
