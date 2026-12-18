@@ -63,10 +63,10 @@
       },
       {
         "source": "SORA explainer",
-        "title": "The Token Bonding Curve Dollar",
-        "description": "I explained the Token Bonding Curve Dollar and its role in the SORA economy.",
-        "url": "https://medium.com/sora-xor/understanding-the-tbcd-and-its-role-in-the-sora-ecosystem-85406048ab3d",
-        "link_label": "Read the TBCD explainer ↗"
+        "title": "Introducing XSTUSD, a SORA stablecoin for the Polkadot ecosystem",
+        "description": "I explained how SORA’s first synthetic asset tracked the value of DAI.",
+        "url": "https://medium.com/sora-xor/introducing-xstusd-a-stablecoin-on-sora-for-polkadot-ecosystem-public-testing-a3861c13643e",
+        "link_label": "Read the XSTUSD explainer ↗"
       },
       {
         "source": "Culture, technology and food reporting",
