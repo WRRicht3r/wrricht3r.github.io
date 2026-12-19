@@ -3,13 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="{{ page.description | escape }}">
-<meta property="og:type" content="website">
-<meta property="og:title" content="{{ page.title | default: 'William Richter | Institutional blockchain communications' | escape }}">
-<meta property="og:description" content="{{ page.description | escape }}">
-<meta property="og:image" content="{{ '/assets/william-richter.jpg' | absolute_url }}">
-<meta property="og:image:alt" content="William Richter">
-<title>{{ page.title | default: 'William Richter | Institutional blockchain communications' | escape }}</title>
+{% include head.html %}
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 <link rel="icon" type="image/x-icon" href="{{ '/assets/favicon.ico' | relative_url }}">
 <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicon-32x32.png' | relative_url }}">
@@ -20,7 +14,7 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header>
   <div class="container header-inner">
-    <a class="logo" href="#top" aria-label="William Richter, back to top">WR.</a>
+    <a class="logo" href="#top" aria-label="WR. William Richter, back to top">WR.</a>
     <nav aria-label="Main navigation">
       <a href="#expertise">Expertise</a>
       <a href="#work">Work</a>
@@ -34,13 +28,12 @@
   <section class="hero section" id="top">
     <div class="container hero-grid">
       <div class="hero-copy">
-        <div class="label">Zug · Switzerland</div>
-        <h1>William Richter</h1>
-        <p class="tagline">Institutional blockchain communications for fintech, enterprise teams and public institutions.</p>
-        <p>I turn digital-finance and protocol work into proposals, research, documentation and stakeholder reports.</p>
+        <div class="label">Based in Zug, Switzerland. Working internationally.</div>
+        <h1>William Richter<span class="tagline"> <span class="divider">| </span>Research, Technology &amp; Strategic Communications</span></h1>
+        {{ content }}
         <div class="actions">
-          <a class="button" href="#expertise">View selected work ↓</a>
-          <a class="button button-outline" href="mailto:ryan.rrr66@gmail.com">Contact me</a>
+          <a class="button" href="#work">View selected work ↓</a>
+          <a class="button button-outline" href="#contact">Get in touch</a>
         </div>
       </div>
       <figure class="portrait">
@@ -53,20 +46,34 @@
     <div class="container">
       <div class="proof-grid">
         {% for item in site.data.proof %}
-        <div class="proof-tile">
+        <a class="proof-tile" href="#{{ item.anchor }}">
           <strong>{{ item.value | escape }}</strong>
           <span>{{ item.label | escape }}</span>
-        </div>
+        </a>
         {% endfor %}
       </div>
-      <p class="nda-note">Much of my institutional proposal and technical-documentation work is covered by NDAs; this page shows public examples and summarises confidential work without naming clients.</p>
+    </div>
+  </section>
+
+  <section class="section" id="expertise">
+    <div class="container">
+      <h2>Areas of expertise</h2>
+      <div class="card-grid">
+        {% for area in site.data.expertise %}
+        <article class="card">
+          <h3>{{ area.title | escape }}</h3>
+          <p>{{ area.text | escape }}</p>
+        </article>
+        {% endfor %}
+      </div>
     </div>
   </section>
 
   <section class="section featured" id="work">
     <div class="container">
-      <div class="label">Featured case study</div>
+      <div class="label">Featured case study · Institutional and public-sector projects</div>
       <h2>Presto · Tokenised Crop Receipts</h2>
+      <p>An NGO wanted to explore whether a blockchain could represent crop receipts as digital assets. I helped turn that question into a proposal and coordinated reporting through delivery.</p>
       <ol class="step-grid">
         {% for step in site.data.presto_steps %}
         <li class="card step-card">
@@ -75,93 +82,85 @@
         </li>
         {% endfor %}
       </ol>
-      <a class="text-link" href="https://github.com/sora-xor/sora2-network/tree/master/pallets/presto" target="_blank" rel="noopener noreferrer">View the SORA Presto pallet ↗</a>
+      <a class="text-link" href="https://github.com/sora-xor/sora2-network/tree/master/pallets/presto" target="_blank" rel="noopener noreferrer">Explore the Presto source code ↗</a>
     </div>
   </section>
 
-  <section class="section selected-work" id="expertise">
+  <section class="section" id="selected-work-cards">
     <div class="container">
-      <div class="label">Expertise</div>
       <h2>Selected work</h2>
-      {% for group in site.data.selected_work %}
-      <div class="work-group" {% if forloop.first %}id="selected-work-cards"{% endif %}>
-        <h3>{{ group.title | escape }}</h3>
-        <div class="card-grid">
-          {% for card in group.cards %}
-          <article class="card work-card">
-            <div class="label">{{ card.source | escape }}</div>
-            <h4>{{ card.title | escape }}</h4>
-            <p>{{ card.description | escape }}</p>
-            {% for link in card.links %}
-            <a class="text-link" href="{{ link.url | escape }}" target="_blank" rel="noopener noreferrer">{{ link.label | escape }}</a>
-            {% endfor %}
-            {% if card.url %}
-              {% assign card_prefix = card.url | slice: 0, 4 %}
-              {% if card_prefix == 'http' %}
-              <a class="text-link" href="{{ card.url }}" target="_blank" rel="noopener noreferrer">{{ card.link_label | escape }}</a>
-              {% else %}
-              <a class="text-link" href="{{ card.url | relative_url }}">{{ card.link_label | escape }}</a>
-              {% endif %}
-            {% endif %}
-          </article>
-          {% endfor %}
-        </div>
-      </div>
-      {% endfor %}
-    </div>
-  </section>
-
-  <section class="section open-source" id="open-source">
-    <div class="container">
-      <div class="label">Projects and credentials</div>
-      <h2>Open source</h2>
       <div class="card-grid">
-        {% for item in site.data.open_source %}
-        <article class="card open-source-card">
-          <h3>{{ item.title | escape }}</h3>
-          <p>{{ item.description | escape }}</p>
-          {% if item.badges %}
-          <div class="badge-row" aria-label="Linux Foundation certificates">
-            {% for badge in item.badges %}<span class="badge" title="{{ badge.name | escape }}">{{ badge.code | escape }}</span>{% endfor %}
+        {% for card in site.data.selected_work %}
+        <article class="card work-card" id="{{ card.id }}">
+          <div class="label">{{ card.source | escape }}</div>
+          <h3>{{ card.title | escape }}</h3>
+          <p>{{ card.description | escape }}</p>
+          <div class="links">
+            {% for link in card.links %}
+            {% assign first = link.url | slice: 0 %}
+            <a href="{% if first == '/' %}{{ link.url | relative_url }}{% else %}{{ link.url | escape }}{% endif %}">{{ link.label | escape }}</a>
+            {% endfor %}
           </div>
-          {% endif %}
-          {% for link in item.links %}
-          <a class="text-link" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label | escape }}</a>
-          {% endfor %}
         </article>
         {% endfor %}
       </div>
+      <p class="archive-link"><a href="{{ '/publications/' | relative_url }}">Browse journalism, interviews and technology explainers ↗</a></p>
     </div>
   </section>
 
-  <section class="section speaking" id="speaking">
+  <section class="section institutional" id="institutional">
     <div class="container">
-      <div class="label">Selected speaking</div>
-      <p class="speaking-line">
-        {% for event in site.data.speaking %}{{ event | escape }}{% unless forloop.last %}<span aria-hidden="true"> · </span>{% endunless %}{% endfor %}
-      </p>
+      <h2>Confidential engagements</h2>
+      <p>At Soramitsu, I worked with technical teams on central bank digital currency and payment-system proposals. I translated engineering specifications into tender responses so evaluators could compare the proposed system with their requirements.</p>
+      <p>My institutional work also includes research, technical documentation and stakeholder briefings. Confidentiality agreements limit what I can publish, but I can <a href="#contact">discuss my responsibilities</a> within those agreements.</p>
+    </div>
+  </section>
+
+  <section class="section" id="speaking">
+    <div class="container">
+      <h2>Speaking &amp; credentials</h2>
+      <div class="columns">
+        <div>
+          <h3>International talks</h3>
+          <ul>
+            {% for event in site.data.speaking %}<li>{{ event | escape }}</li>{% endfor %}
+          </ul>
+          <a href="https://www.publish0x.com/727-ventures/how-polkadot-promotes-mass-adoption-of-web3-during-the-websu-xlqwwlw">Web Summit 2022 recap ↗</a>
+        </div>
+        <div>
+          <h3>Professional affiliations</h3>
+          <p>I’m a member of <a href="https://www.daosuisse.com/about-us">DAOSuisse</a> and the Association of Cryptocurrency Journalists and Researchers, where I served as an <a href="https://www.pr.com/press-release/877195">at-large board member in 2023</a>.</p>
+          <h3>Linux Foundation course certificates</h3>
+          <ul class="credentials">
+            {% for course in site.data.credentials %}
+            <li><span class="badge">{{ course.code }}</span> <a href="{{ course.url }}">{{ course.name | escape }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="section about" id="about">
     <div class="container">
-      <div class="label">A little about me</div>
       <h2>About</h2>
-      <p>Based in Zug, Switzerland, I work across institutional blockchain communications, digital finance and open-source technology.</p>
-      <p>I work in English and Spanish and am a member of <a href="https://www.daosuisse.com/about-us" target="_blank" rel="noopener noreferrer">DAOSuisse</a> and the <a href="https://www.acjr.network/abouttheacjr" target="_blank" rel="noopener noreferrer">Association of Crypto Journalists and Researchers</a>.</p>
-      <p>Earlier in my career I reported on culture, technology and food; <a href="{{ '/publications/' | relative_url }}">read selected full texts in the publication archive ↗</a>.</p>
+      <p>I started in journalism, reporting on subjects from Mexican culture to food technology. Whether I’m interviewing a founder or working with engineers, I start by asking what the reader needs to decide.</p>
+      <p>That question shapes my work on technology adoption. What makes a new system worth trusting, and what would a business, public institution or individual need to see before using it?</p>
+      <p>I work internationally in English and Spanish from Zug, Switzerland.</p>
     </div>
   </section>
 </main>
 
 <footer class="section contact" id="contact">
   <div class="container">
-    <div class="label">Start a conversation</div>
-    <h2>Contact</h2>
-    <p>I’m open to roles and collaborations with fintech, enterprise blockchain and institutional teams.</p>
-    <div class="contact-links">
-      <a href="mailto:ryan.rrr66@gmail.com">Email ↗</a>
-      <a href="https://www.linkedin.com/in/williamrichter-web3/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    <div class="label">Contact</div>
+    <h2>Let’s work together</h2>
+    <p>I’m open to full-time roles, consulting engagements and independent projects with technology companies, banks, consultancies, public agencies and international organisations.</p>
+    <p>If you’re introducing AI or enterprise software, evaluating a payments system or preparing a proposal, I can help you research the options and explain them to your audience.</p>
+    <div class="links">
+      <a href="mailto:ryan.rrr66@gmail.com">Email me</a>
+      <a href="{{ site.linkedin }}">LinkedIn</a>
+      <a href="{{ site.github_profile }}">GitHub</a>
     </div>
   </div>
 </footer>

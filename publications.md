@@ -1,22 +1,30 @@
 ---
 layout: publication
-title: Earlier publications
+title: "Journalism & Technology Writing | William Richter"
 permalink: /publications/
 description: Full texts and selected essays from William Richter’s publication archive.
 ---
 
-# Earlier publications
+# Journalism & technology writing
 {: #earlier-journalism }
 
 By William Richter
 
 Archived texts from my publication portfolio. References to current events and forecasts reflect the articles as written.
 
+## Technology and digital finance
+
+- [SORA development proposals](https://hackernoon.com/power-of-proposals-understanding-soras-decentralized-development-process)
+- [Introduction to DeFi and the SORA Academy](https://medium.com/sora-xor/introduction-to-defi-and-the-sora-academy-c0a4d98ccd12)
+- [Introducing XSTUSD, a SORA stablecoin for the Polkadot ecosystem](https://medium.com/sora-xor/introducing-xstusd-a-stablecoin-on-sora-for-polkadot-ecosystem-public-testing-a3861c13643e)
+
 ## Selected Medium essays on NFTs
 
 - [NFT, The New Collectible](https://wrrichter.medium.com/nft-the-new-collectible-ec2a8a211a14). I argued that NFTs retain value through their distinct identities.
 - [NFT para chavos](https://wrrichter.medium.com/nft-para-chavos-aadd3e2c1a92). I introduced NFTs to young Spanish-speaking readers as a tool for artists and creators.
 - [NFT and Friends](https://wrrichter.medium.com/nft-and-friends-35b051c6e6c9). I introduced digital collectibles beyond the headline sale of Jack Dorsey’s first tweet.
+
+## Journalism and interviews
 
 - [‘Echoes of Ink and Paper’: Frida Kahlo from the Inside](#frida-kahlo)
 - [Everything You Ever Wanted To Know About El Chapo Guzmán](#el-chapo)
@@ -45,7 +53,7 @@ Amongst the documents and items displayed, there are around 50 pictures which da
 
 *Echoes of ink and paper: Frida Kahlo from the inside *will be at the Diego Rivera y Frida Kahlo Studio Museum in San Ángel, until November 8.
 
-If you wish to see more of Cristina Kahlo’s work, click [here](http://www.cristinakahlo.com/index.html).
+If you wish to see more of Cristina Kahlo’s work, visit [Cristina Kahlo’s website](https://www.cristinakahlo.com/).
 
 ---
 
@@ -95,7 +103,7 @@ Scientists at the National Polytechnic Institute of Mexico have created a glove 
 
 Doctors Miguel Félix Mata and Helena Luna García designed this Bluetooth-enabled item that senses the movement of the hands and relates it to words in international sign language.
 
-Once the message has been signed, the glove transmits its translation to the mobile device through an app (now available on the [Google Play Store](http://gadgets.ndtv.com/tags/an)), which comes out as a voice message.
+Once the message has been signed, the glove transmits its translation to the mobile device through an app (now available on the Google Play Store), which comes out as a voice message.
 
 The team explains:
 
@@ -114,7 +122,7 @@ They say if you look closely enough, you can find anything in Mexico City Center
 
 Located in an area of the city better known as La Merced, the place is also known as “Witchcraft Market” (“Mercado de los brujos”) for the sale of a large amount of occult goods. Even though Mexico is a mostly Catholic country, there are a lot of believers in the so-called “Popular Religion”, a mix of Catholicism and elements of other beliefs from Pre-hispanic, Asian and African cultures.
 
-Witchraft Market’s Aisle 8 has items from Caribbean [Santeria](http://en.wikipedia.org/wiki/San)‘s various beliefs and rituals, so you can find images with a clear African influence. There is also an abundance of statues representing saints such as the [Santa Muerte](http://en.wikipedia.org/wiki/Santa_Muerte) and [Jesús Malverde](http://en.wikipedia.org/wiki/Jes%C3%BAs_Malverde). According to the [market’s website](http://mercadosonora.galeon.com/inicio.htm):
+Witchraft Market’s Aisle 8 has items from Caribbean Santeria‘s various beliefs and rituals, so you can find images with a clear African influence. There is also an abundance of statues representing saints such as the [Santa Muerte](http://en.wikipedia.org/wiki/Santa_Muerte) and [Jesús Malverde](http://en.wikipedia.org/wiki/Jes%C3%BAs_Malverde). According to the market’s website:
 
 Whether you believe in witchcraft or not, it’s worth your while to walk around this area and get to know the way these people work, who, as they assure you, know all sorts of tricks to get rid of any evil done against people, from classic “limpias” (cleansing) with pepper tree branches or an egg, to the most complex Afro-Cuban incantations. But what really draws attention are the tarot or palm readings that the people here perform.
 
@@ -133,7 +141,7 @@ Many know Charlie from the biker series *Sons Of Anarchy*. However according to 
 
 We don’t mean to take sides, but in situations like this, a boycott doesn’t make much sense. This is film and if it approaches a real character, the movie elements should to keep the resemblance with real life.
 
-However, ever since the news appeared on [*Deadline*](https://d), attacks to the production company Legendary persist on social media regarding the choice actor for the role of Edgar. In the words of the creator of the controversial trend \#OscarsSoWhite, April Reign:
+However, ever since the news appeared on *Deadline*, attacks to the production company Legendary persist on social media regarding the choice actor for the role of Edgar. In the words of the creator of the controversial trend \#OscarsSoWhite, April Reign:
 
 “From the very start, don’t just assume that a white man or woman can play a particular role. Open your minds to exploring the same film with a different person.”
 

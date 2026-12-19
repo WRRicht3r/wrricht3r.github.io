@@ -1,88 +1,86 @@
 [
   {
-    "title": "Institutional and digital finance",
-    "cards": [
+    "source": "Research & thought leadership",
+    "title": "The economics of cultivated meat",
+    "description": "I interviewed a food technology founder about production costs and supply chains to show readers what local production would require.",
+    "links": [
       {
-        "source": "Soramitsu · confidential engagements",
-        "title": "CBDC and payment-system proposals",
-        "description": "I prepared CBDC and payment-system proposals for central banks and financial institutions at Soramitsu.",
-        "url": "#contact",
-        "link_label": "Discuss relevant experience ↗"
-      },
-      {
-        "source": "Ghostwriter, published under Makoto Takemiya’s name",
-        "title": "Bakong and central-bank digital currencies",
-        "description": "I explained Cambodia’s Bakong initiative and its relevance to central banks.",
-        "url": "https://www.weforum.org/stories/2021/08/cambodias-digital-currency-ishowing-other-central-banks-the-way/",
-        "link_label": "Read the WEF article ↗"
-      },
-      {
-        "source": "Documentation maintainer",
-        "title": "Hyperledger Iroha",
-        "description": "I maintain Hyperledger Iroha documentation and contributed to the 2026 Fujiwara testnet tutorial.",
-        "links": [
-          {
-            "label": "View maintainers ↗",
-            "url": "https://github.com/hyperledger-iroha/iroha/blob/main/MAINTAINERS.md"
-          },
-          {
-            "label": "View documentation contributions ↗",
-            "url": "https://github.com/hyperledger-iroha/iroha-docs/issues?q=author%3AWRRicht3r"
-          }
-        ]
+        "label": "Read the Supertrends interview",
+        "url": "/publications/#locally-produced-meat"
       }
-    ]
+    ],
+    "id": "research"
   },
   {
-    "title": "Governance and reporting",
-    "cards": [
+    "source": "Technical & product communications",
+    "title": "Fearless Wallet for Android",
+    "description": "I published the 4.2.0 release, giving users and integrators a guide to TON transfers and WalletConnect changes.",
+    "links": [
       {
-        "source": "40+ community memoranda",
-        "title": "Multi-million milestone reporting",
-        "description": "I reported multi-million milestone payouts across more than 40 SORA community memoranda.",
-        "url": "https://github.com/sora-xor/sora-accounting",
-        "link_label": "Explore SORA Accounting ↗"
-      },
-      {
-        "source": "SORA governance",
-        "title": "SORA development proposals",
-        "description": "I explained the SORA community proposal and RFP process for an international audience.",
-        "url": "https://hackernoon.com/power-of-proposals-understanding-soras-decentralized-development-process",
-        "link_label": "Read the proposal-process article ↗"
-      },
-      {
-        "source": "Blockchain education",
-        "title": "Introduction to DeFi and the SORA Academy",
-        "description": "I explained how decentralised finance works and introduced readers to the SORA Academy.",
-        "url": "https://medium.com/sora-xor/introduction-to-defi-and-the-sora-academy-c0a4d98ccd12",
-        "link_label": "Read the introduction ↗"
+        "label": "Release notes ↗",
+        "url": "https://github.com/soramitsu/fearless-Android/releases/tag/v4.2.0"
       }
-    ]
+    ],
+    "id": "product"
   },
   {
-    "title": "Research and writing",
-    "cards": [
+    "source": "Marketing & editorial content",
+    "title": "SORA Ecosystem Updates",
+    "description": "I combined developer reports with milestone updates so users could see which features had shipped and how card swaps worked.",
+    "links": [
       {
-        "source": "Public documentation",
-        "title": "SORA Ecosystem Updates",
-        "description": "I combined developer updates with milestone reports to explain project progress and how features like SORA Card swaps worked.",
-        "url": "https://medium.com/sora-xor/sora-ecosystem-updates-88-june-33-2025-01ffc03a468b",
-        "link_label": "Read update #88 ↗"
-      },
-      {
-        "source": "SORA explainer",
-        "title": "Introducing XSTUSD, a SORA stablecoin for the Polkadot ecosystem",
-        "description": "I explained how SORA’s first synthetic asset tracked the value of DAI.",
-        "url": "https://medium.com/sora-xor/introducing-xstusd-a-stablecoin-on-sora-for-polkadot-ecosystem-public-testing-a3861c13643e",
-        "link_label": "Read the XSTUSD explainer ↗"
-      },
-      {
-        "source": "Culture, technology and food reporting",
-        "title": "Earlier journalism",
-        "description": "I reported on Mexican culture, accessibility technology and food innovation early in my career.",
-        "url": "/publications/#earlier-journalism",
-        "link_label": "Read the publication archive ↗"
+        "label": "Read the product update",
+        "url": "https://medium.com/sora-xor/sora-ecosystem-updates-88-june-33-2025-01ffc03a468b"
       }
-    ]
+    ],
+    "id": "editorial"
+  },
+  {
+    "source": "Governance & project reporting",
+    "title": "SORA community memoranda",
+    "description": "I reported milestone payouts across 40+ memoranda so community members could follow expenditure against project commitments.",
+    "links": [
+      {
+        "label": "Review SORA Accounting",
+        "url": "https://github.com/sora-xor/sora-accounting"
+      }
+    ],
+    "id": "reporting"
+  },
+  {
+    "source": "Open-source documentation",
+    "title": "Hyperledger Iroha",
+    "description": "As a documentation maintainer, I edited setup guides and identified missing instructions for developers running the Fujiwara testnet.",
+    "links": [
+      {
+        "label": "Maintainer listing",
+        "url": "https://github.com/hyperledger-iroha/iroha/blob/main/MAINTAINERS.md"
+      },
+      {
+        "label": "Fujiwara tutorial request",
+        "url": "https://github.com/hyperledger-iroha/iroha-docs/issues/523"
+      },
+      {
+        "label": "Documentation contributions",
+        "url": "https://github.com/hyperledger-iroha/iroha-docs/issues?q=author%3AWRRicht3r"
+      }
+    ],
+    "id": "open-source"
+  },
+  {
+    "source": "Technical contributions",
+    "title": "Polkamarkt",
+    "description": "I built the first SORA module, designed the logo and released the code for community developers to extend.",
+    "links": [
+      {
+        "label": "Visit Polkamarkt ↗",
+        "url": "https://polkamarkt.com/"
+      },
+      {
+        "label": "Contribution commit ↗",
+        "url": "https://github.com/sora-xor/sora2-network/commit/903c13ccb2a6a0f427c516ce0d7da82b9c72dc67"
+      }
+    ],
+    "id": "polkamarkt"
   }
 ]
