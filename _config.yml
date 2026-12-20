@@ -4,4 +4,7 @@ baseurl: ""
 markdown: kramdown
 kramdown:
   input: Kramdown
-exclude: [README.md, AGENTS.md, Gemfile, Gemfile.lock]
+exclude: [README.md, AGENTS.md, Gemfile, Gemfile.lock, scripts]
+
+linkedin: "https://www.linkedin.com/in/williamrichter-web3/"
+github_profile: "https://github.com/WRRicht3r"

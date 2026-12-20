@@ -1,16 +1,7 @@
 
 # William Richter — Professional Portfolio
 
-Personal website showcasing my work in Web3 research, writing, institutional blockchain communications, and technical documentation.
-
-The portfolio highlights my experience in:
-
-- Blockchain protocols, governance, DeFi, and CBDCs
-- Institutional communications and public-sector technology
-- Technical proposals, RFPs, and tender documentation
-- Research, journalism, and editorial contributions
-- Open-source projects and technical documentation
-- Public speaking, workshops, and industry engagement
+Portfolio of research, technology and strategic communications work, including digital finance, open-source software and journalism.
 
 ## Previewing Changes Before a Pull Request
 

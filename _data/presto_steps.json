@@ -1,6 +1,18 @@
 [
-  {"title": "Brief", "description": "I attended the information sessions and edited the project brief with the development team."},
-  {"title": "Award", "description": "Our team won the project after I helped prepare and refine the proposal."},
-  {"title": "Milestones", "description": "I oversaw delivery milestones and reporting between the NGO and development team."},
-  {"title": "Results", "description": "I presented the results and documented findings in a report that satisfied both parties."}
+  {
+    "title": "Brief",
+    "description": "I attended the NGO’s information sessions and edited the brief with developers to reflect the project requirements."
+  },
+  {
+    "title": "Award",
+    "description": "I helped prepare the proposal that won the team the project."
+  },
+  {
+    "title": "Milestones",
+    "description": "I coordinated reporting between the NGO and developers so both teams could track progress against the brief."
+  },
+  {
+    "title": "Results",
+    "description": "I presented the findings and wrote a final report for the NGO and development team."
+  }
 ]
