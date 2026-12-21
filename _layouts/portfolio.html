@@ -27,17 +27,17 @@
 <main id="main">
   <section class="hero section" id="top">
     <div class="container hero-grid">
+      <h1>William Richter<span class="tagline"> Technology Ecosystem &amp; Adoption Strategist</span></h1>
       <div class="hero-copy">
-        <div class="label">Based in Zug, Switzerland. Working internationally.</div>
-        <h1>William Richter<span class="tagline"> <span class="divider">| </span>Research, Technology &amp; Strategic Communications</span></h1>
         {{ content }}
+        <p class="availability">Open to senior, permanent, fully remote roles and selected independent projects.</p>
         <div class="actions">
-          <a class="button" href="#work">View selected work ↓</a>
+          <a class="button" href="#work">View selected work</a>
           <a class="button button-outline" href="#contact">Get in touch</a>
         </div>
       </div>
       <figure class="portrait">
-        <img src="{{ '/assets/william-richter.jpg' | relative_url }}" width="1000" height="1000" alt="William Richter">
+        <img src="{{ '/assets/william-richter.jpg' | relative_url }}" width="1000" height="1000" alt="Portrait of William Richter">
       </figure>
     </div>
   </section>
@@ -57,12 +57,13 @@
 
   <section class="section" id="expertise">
     <div class="container">
-      <h2>Areas of expertise</h2>
+      <h2>Areas of Expertise</h2>
       <div class="card-grid">
         {% for area in site.data.expertise %}
         <article class="card">
           <h3>{{ area.title | escape }}</h3>
           <p>{{ area.text | escape }}</p>
+          <a href="#{{ area.anchor }}">{{ area.example | escape }}</a>
         </article>
         {% endfor %}
       </div>
@@ -71,24 +72,25 @@
 
   <section class="section featured" id="work">
     <div class="container">
-      <div class="label">Featured case study · Institutional and public-sector projects</div>
-      <h2>Presto · Tokenised Crop Receipts</h2>
-      <p>An NGO wanted to explore whether a blockchain could represent crop receipts as digital assets. I helped turn that question into a proposal and coordinated reporting through delivery.</p>
-      <ol class="step-grid">
-        {% for step in site.data.presto_steps %}
-        <li class="card step-card">
-          <div class="label">{{ step.title | escape }}</div>
-          <p>{{ step.description | escape }}</p>
-        </li>
+      <div class="label">Selected Work</div>
+      <h2>Behind the Work</h2>
+      {% assign studies = site.cases | sort: 'order' %}
+      <div class="studies">
+        {% for study in studies %}
+        <a id="{{ study.anchor }}" class="card study-link" href="{{ study.url | relative_url }}">
+          <div><div class="label">{{ study.project | escape }}</div>
+          <h3>{{ study.headline | escape }}</h3></div>
+          <p>{{ study.description | escape }}</p>
+          <span aria-hidden="true">→</span>
+        </a>
         {% endfor %}
-      </ol>
-      <a class="text-link" href="https://github.com/sora-xor/sora2-network/tree/master/pallets/presto" target="_blank" rel="noopener noreferrer">Explore the Presto source code ↗</a>
+      </div>
     </div>
   </section>
 
   <section class="section" id="selected-work-cards">
     <div class="container">
-      <h2>Selected work</h2>
+      <h2>Partnerships, Products &amp; Open Source</h2>
       <div class="card-grid">
         {% for card in site.data.selected_work %}
         <article class="card work-card" id="{{ card.id }}">
@@ -110,27 +112,32 @@
 
   <section class="section institutional" id="institutional">
     <div class="container">
-      <h2>Confidential engagements</h2>
-      <p>At Soramitsu, I worked with technical teams on central bank digital currency and payment-system proposals. I translated engineering specifications into tender responses so evaluators could compare the proposed system with their requirements.</p>
-      <p>My institutional work also includes research, technical documentation and stakeholder briefings. Confidentiality agreements limit what I can publish, but I can <a href="#contact">discuss my responsibilities</a> within those agreements.</p>
+      <h2>Institutional Projects at Soramitsu</h2>
+      <div class="columns">
+        <div><h3>Central Bank Digital Currency</h3>
+        <p>I worked through central bank requirements with technical specialists and turned their answers into proposal material that evaluators could check against the brief.</p></div>
+        <div><h3>Payment Systems</h3>
+        <p>I translated engineering specifications into tender responses, explaining how the proposed system would meet the institution’s operating requirements.</p></div>
+      </div>
+      <p>These engagements are confidential. I can <a href="#contact">discuss my role</a> within those agreements.</p>
     </div>
   </section>
 
   <section class="section" id="speaking">
     <div class="container">
-      <h2>Speaking &amp; credentials</h2>
+      <h2>Speaking &amp; Credentials</h2>
       <div class="columns">
         <div>
-          <h3>International talks</h3>
+          <h3>International Talks</h3>
           <ul>
             {% for event in site.data.speaking %}<li>{{ event | escape }}</li>{% endfor %}
           </ul>
-          <a href="https://www.publish0x.com/727-ventures/how-polkadot-promotes-mass-adoption-of-web3-during-the-websu-xlqwwlw">Web Summit 2022 recap ↗</a>
+          <a href="https://www.publish0x.com/727-ventures/how-polkadot-promotes-mass-adoption-of-web3-during-the-websu-xlqwwlw">Web Summit 2022 recap ↗</a> · <a href="https://medium.com/klaytn/recap-of-ama-with-soramitsu-1d81813e4602">Klaytn partner Q&amp;A</a>
         </div>
         <div>
-          <h3>Professional affiliations</h3>
-          <p>I’m a member of <a href="https://www.daosuisse.com/about-us">DAOSuisse</a> and the Association of Cryptocurrency Journalists and Researchers, where I served as an <a href="https://www.pr.com/press-release/877195">at-large board member in 2023</a>.</p>
-          <h3>Linux Foundation course certificates</h3>
+          <h3>Professional Affiliations</h3>
+          <p>In 2023 I served on the board of the Association of Cryptocurrency Journalists and Researchers as an <a href="https://www.pr.com/press-release/877195">at-large member</a>.</p>
+          <h3>Linux Foundation Course Certificates</h3>
           <ul class="credentials">
             {% for course in site.data.credentials %}
             <li><span class="badge">{{ course.code }}</span> <a href="{{ course.url }}">{{ course.name | escape }}</a></li>
@@ -144,19 +151,25 @@
   <section class="section about" id="about">
     <div class="container">
       <h2>About</h2>
-      <p>I started in journalism, reporting on subjects from Mexican culture to food technology. Whether I’m interviewing a founder or working with engineers, I start by asking what the reader needs to decide.</p>
-      <p>That question shapes my work on technology adoption. What makes a new system worth trusting, and what would a business, public institution or individual need to see before using it?</p>
-      <p>I work internationally in English and Spanish from Zug, Switzerland.</p>
+      <p>Journalism taught me to follow a claim back to its source. As a researcher interviewing founders, I learned to ask who would pay for an invention and why. These days it sometimes means opening a codebase.</p>
+      <p>As Head of Ecosystem Growth at Soramitsu, I worked across languages and time zones with engineers, partners and communities. I could ask a developer to explain a feature, help an ambassador teach it in another language or investigate why it failed on a user’s phone.</p>
+      <p>I’m drawn to technologies that change who can access a service. The economics matter. A cheaper way to move money is only useful if the people who need it can afford to get started.</p>
     </div>
   </section>
 </main>
 
 <footer class="section contact" id="contact">
   <div class="container">
+    <span class="contact-cat" aria-hidden="true">
+    <svg width="29" height="27" viewBox="0 0 29 27" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+      <path d="M5.4 12.2 5 4.6l6 4.4a12 12 0 0 1 7 0l6-4.4-.4 7.6c1.2 1.2 1.8 2.7 1.8 4.2 0 4.1-4.4 6.5-10.9 6.5S3.6 20.5 3.6 16.4c0-1.5.6-3 1.8-4.2Z"></path>
+      <path d="M9.9 14.5h.2m8.8 0h.2m-6 2.2 1.4 1.1 1.4-1.1M5.8 16.8 1 15.9m4.8 3-4.4 1.2m21.8-3.3 4.8-.9m-4.8 3 4.4 1.2"></path>
+    </svg>
+    </span>
     <div class="label">Contact</div>
-    <h2>Let’s work together</h2>
-    <p>I’m open to full-time roles, consulting engagements and independent projects with technology companies, banks, consultancies, public agencies and international organisations.</p>
-    <p>If you’re introducing AI or enterprise software, evaluating a payments system or preparing a proposal, I can help you research the options and explain them to your audience.</p>
+    <h2>Let’s Work Together</h2>
+    <p>I’m looking for a senior, permanent, fully remote role with a founder-led technology company or scale-up. I’m based in Zug and available for occasional travel.</p>
+    <p>I work hands-on as an individual contributor or functional lead in ecosystem development, product adoption and strategic initiatives. I also take on selected independent projects.</p>
     <div class="links">
       <a href="mailto:ryan.rrr66@gmail.com">Email me</a>
       <a href="{{ site.linkedin }}">LinkedIn</a>

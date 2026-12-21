@@ -1,56 +1,8 @@
 [
   {
-    "source": "Research & thought leadership",
-    "title": "The economics of cultivated meat",
-    "description": "I interviewed a food technology founder about production costs and supply chains to show readers what local production would require.",
-    "links": [
-      {
-        "label": "Read the Supertrends interview",
-        "url": "/publications/#locally-produced-meat"
-      }
-    ],
-    "id": "research"
-  },
-  {
-    "source": "Technical & product communications",
-    "title": "Fearless Wallet for Android",
-    "description": "I published the 4.2.0 release, giving users and integrators a guide to TON transfers and WalletConnect changes.",
-    "links": [
-      {
-        "label": "Release notes ↗",
-        "url": "https://github.com/soramitsu/fearless-Android/releases/tag/v4.2.0"
-      }
-    ],
-    "id": "product"
-  },
-  {
-    "source": "Marketing & editorial content",
-    "title": "SORA Ecosystem Updates",
-    "description": "I combined developer reports with milestone updates so users could see which features had shipped and how card swaps worked.",
-    "links": [
-      {
-        "label": "Read the product update",
-        "url": "https://medium.com/sora-xor/sora-ecosystem-updates-88-june-33-2025-01ffc03a468b"
-      }
-    ],
-    "id": "editorial"
-  },
-  {
-    "source": "Governance & project reporting",
-    "title": "SORA community memoranda",
-    "description": "I reported milestone payouts across 40+ memoranda so community members could follow expenditure against project commitments.",
-    "links": [
-      {
-        "label": "Review SORA Accounting",
-        "url": "https://github.com/sora-xor/sora-accounting"
-      }
-    ],
-    "id": "reporting"
-  },
-  {
     "source": "Open-source documentation",
     "title": "Hyperledger Iroha",
-    "description": "As a documentation maintainer, I edited setup guides and identified missing instructions for developers running the Fujiwara testnet.",
+    "description": "I review setup instructions from a developer’s perspective. Could someone run the Fujiwara test network on their own hardware? I opened the tutorial request and started a walkthrough.",
     "links": [
       {
         "label": "Maintainer listing",
@@ -61,26 +13,78 @@
         "url": "https://github.com/hyperledger-iroha/iroha-docs/issues/523"
       },
       {
-        "label": "Documentation contributions",
-        "url": "https://github.com/hyperledger-iroha/iroha-docs/issues?q=author%3AWRRicht3r"
+        "label": "Walkthrough draft",
+        "url": "https://github.com/sora-xor/sora-docs/pull/338"
       }
     ],
     "id": "open-source"
   },
   {
-    "source": "Technical contributions",
-    "title": "Polkamarkt",
-    "description": "I built the first SORA module, designed the logo and released the code for community developers to extend.",
+    "id": "wiki",
+    "source": "Developer enablement",
+    "title": "SORA Wiki",
+    "description": "I removed obsolete token listings, added SORA v3 explanations with images and flagged mobile navigation problems for maintainers.",
     "links": [
       {
-        "label": "Visit Polkamarkt ↗",
-        "url": "https://polkamarkt.com/"
+        "label": "Review my changes",
+        "url": "https://github.com/sora-xor/sora-docs/pull/334"
       },
       {
-        "label": "Contribution commit ↗",
-        "url": "https://github.com/sora-xor/sora2-network/commit/903c13ccb2a6a0f427c516ce0d7da82b9c72dc67"
+        "label": "Mobile issue",
+        "url": "https://github.com/sora-xor/sora-docs/issues/197"
+      }
+    ]
+  },
+  {
+    "id": "klaytn",
+    "source": "Partner coordination",
+    "title": "Klaytn Exchange Testnet",
+    "description": "I worked with the product owner on reports, joined partner calls and coordinated joint announcements. The project team resolved 154 issues during testing.",
+    "links": [
+      {
+        "label": "Team results",
+        "url": "https://soramitsu.co.jp/klaytn-dex-testnet-completed"
+      }
+    ]
+  },
+  {
+    "id": "editorial",
+    "source": "Product communication",
+    "title": "From Commits to Product Updates",
+    "description": "I checked engineering progress against milestones, explained features to users and used their questions to decide what to cover next.",
+    "links": [
+      {
+        "label": "SORA update",
+        "url": "https://medium.com/sora-xor/sora-ecosystem-updates-88-june-33-2025-01ffc03a468b"
+      },
+      {
+        "label": "Polkaswap update",
+        "url": "https://medium.com/polkaswap/polkaswap-ecosystem-updates-73-december-15-2023-8760fdf39b14"
+      }
+    ]
+  },
+  {
+    "id": "joint-venture",
+    "source": "Editorial operations",
+    "title": "Fraud Intelligence Blockchain",
+    "description": "I reconciled feedback and deadlines across two companies, secured approvals, published via GitHub and Vercel and distributed the finished pieces.",
+    "links": [
+      {
+        "label": "Joint venture background",
+        "url": "https://soramitsu.co.jp/fil-blockchain-launch"
+      }
+    ]
+  },
+  {
+    "source": "Research & thought leadership",
+    "title": "The Economics of Cultivated Meat",
+    "description": "I interviewed a food technology founder about production costs and supply chains to show readers what local production would require.",
+    "links": [
+      {
+        "label": "Read the Supertrends interview",
+        "url": "/publications/#locally-produced-meat"
       }
     ],
-    "id": "polkamarkt"
+    "id": "research"
   }
 ]

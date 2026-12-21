@@ -5,26 +5,26 @@ permalink: /publications/
 description: Full texts and selected essays from William Richter’s publication archive.
 ---
 
-# Journalism & technology writing
+# Journalism & Technology Writing
 {: #earlier-journalism }
 
 By William Richter
 
 Archived texts from my publication portfolio. References to current events and forecasts reflect the articles as written.
 
-## Technology and digital finance
+## Technology and Digital Finance
 
 - [SORA development proposals](https://hackernoon.com/power-of-proposals-understanding-soras-decentralized-development-process)
 - [Introduction to DeFi and the SORA Academy](https://medium.com/sora-xor/introduction-to-defi-and-the-sora-academy-c0a4d98ccd12)
 - [Introducing XSTUSD, a SORA stablecoin for the Polkadot ecosystem](https://medium.com/sora-xor/introducing-xstusd-a-stablecoin-on-sora-for-polkadot-ecosystem-public-testing-a3861c13643e)
 
-## Selected Medium essays on NFTs
+## Selected Medium Essays on NFTs
 
 - [NFT, The New Collectible](https://wrrichter.medium.com/nft-the-new-collectible-ec2a8a211a14). I argued that NFTs retain value through their distinct identities.
 - [NFT para chavos](https://wrrichter.medium.com/nft-para-chavos-aadd3e2c1a92). I introduced NFTs to young Spanish-speaking readers as a tool for artists and creators.
 - [NFT and Friends](https://wrrichter.medium.com/nft-and-friends-35b051c6e6c9). I introduced digital collectibles beyond the headline sale of Jack Dorsey’s first tweet.
 
-## Journalism and interviews
+## Journalism and Interviews
 
 - [‘Echoes of Ink and Paper’: Frida Kahlo from the Inside](#frida-kahlo)
 - [Everything You Ever Wanted To Know About El Chapo Guzmán](#el-chapo)
@@ -74,7 +74,7 @@ They also exact terrifying revenge on any rivals or opposition. A [BBC investiga
 
 El Chapo’s men don’t mess around.
 
-### Facts and figures
+### Facts and Figures
 
 - He is known as “El Chapo” due to his short height. When he was fifteen, he started planting marijuana in his native Sinaloa with his uncle Pedro, and it was during that time that he was given the nickname.
 

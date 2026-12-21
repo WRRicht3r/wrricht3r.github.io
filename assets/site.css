@@ -42,11 +42,12 @@ body { margin: 0; }
 #wr4 h4 { margin-bottom: 16px; font-size: 20px; }
 #wr4 p { margin-bottom: 16px; color: var(--muted); }
 #wr4 .label { margin-bottom: 8px; color: var(--sand); font-size: 12px; font-weight: bold; letter-spacing: .08em; text-transform: uppercase; }
-#wr4 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(240px, 1fr); align-items: center; gap: 48px; }
+#wr4 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(240px, 1fr); align-items: center; gap: 24px 48px; }
+#wr4 .hero h1 { margin: 0; align-self: end; }
+#wr4 .hero-copy { align-self: start; }
 #wr4 .tagline { text-wrap: balance; display: block; margin-top: 8px; font-size: clamp(22px, 2.2vw, 30px); letter-spacing: normal; line-height: 1.2; }
-#wr4 .divider { position: absolute; clip-path: inset(50%); }
 #wr4 .hero-copy > p:first-of-type { font-size: 21px; line-height: 1.4; color: var(--ink); }
-#wr4 .portrait { width: 100%; max-width: 440px; aspect-ratio: 1; margin: 0; justify-self: end; overflow: hidden; background: #ded5c6; }
+#wr4 .portrait { grid-area: 1 / 2 / 3 / 3; width: 100%; max-width: 440px; aspect-ratio: 1; margin: 0; justify-self: end; overflow: hidden; background: #ded5c6; }
 #wr4 .portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
 #wr4 .actions { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 24px; }
 #wr4 .button { display: inline-block; padding: 8px 16px; border: 1px solid var(--green); border-radius: 4px; background: var(--green); color: #fff; font-size: 16px; text-decoration: none; }
@@ -65,13 +66,12 @@ body { margin: 0; }
 #wr4 .card { font-size: 15px; overflow-wrap: anywhere; }
 #wr4 .card h3 { font-size: 22px; margin-bottom: 8px; }
 #wr4 .card p { margin: 0; }
-#wr4 .card-grid, #wr4 .step-grid, #wr4 .columns { display: grid; gap: 16px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#wr4 .card-grid, #wr4 .columns { display: grid; gap: 16px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 #wr4 .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
 #wr4 .columns ul { padding-left: 24px; margin: 0 0 16px; }
 #wr4 .columns li + li { margin-top: 8px; }
 #wr4 .columns .credentials { padding: 0; list-style: none; }
 #wr4 .credentials li { display: flex; gap: 8px; align-items: baseline; font-size: 15px; }
-#wr4 .step-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 24px 0; padding: 0; list-style: none; }
 #wr4 .work-card { display: flex; flex-direction: column; }
 #wr4 .work-card p { flex: 1; }
 #wr4 .links { display: flex; gap: 8px 16px; flex-wrap: wrap; padding-top: 16px; }
@@ -80,6 +80,8 @@ body { margin: 0; }
 
 #wr4 .about { background: #fff; }
 #wr4 .contact { background: var(--green); color: var(--paper); }
+#wr4 .contact .container { position: relative; }
+#wr4 .contact-cat { position: absolute; top: 0; right: 0; color: #dce7dd; }
 #wr4 .contact .label { color: #bfd2c4; }
 #wr4 .contact p { color: #dce7dd; }
 
@@ -94,17 +96,39 @@ body { margin: 0; }
 #wr4 .publication li { margin-bottom: 8px; }
 #wr4 .publication hr { margin-block: 48px; border: 0; border-top: 1px solid #bdcabc; }
 
+#wr4 .availability { font-style: italic; margin-bottom: 0; }
+#wr4 #expertise .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#wr4 #expertise .card a { display: inline-block; margin-top: 8px; }
+#wr4 .studies { display: grid; gap: 16px; }
+#wr4 .study-link { display: grid; grid-template-columns: 1fr 1.2fr auto; gap: 24px; align-items: center; text-decoration: none; }
+#wr4 .study-link h3 { margin: 0; }
+#wr4 .study-link span { font-size: 24px; }
+#wr4 .study-link:is(:hover, :focus-visible) h3 { text-decoration: underline; }
+#wr4 .study { max-width: 72ch; margin-inline: auto; }
+#wr4 .study h2 { margin: 32px 0 16px; font-size: 30px; }
+#wr4 .study .lead { font-size: 21px; color: var(--ink); }
+#wr4 .study .links { border-top: 1px solid var(--line); margin-top: 32px; }
+#wr4 .process { margin: 24px 0; padding: 16px; background: var(--green-soft); border-radius: 4px; }
+#wr4 .process p:last-child { margin-bottom: 0; }
+
 @media (max-width: 980px) {
   :root { --page-gutter: 24px; }
   #wr4 .hero-grid { gap: 24px; }
-  #wr4 .proof-grid, #wr4 .step-grid, #wr4 .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #wr4 .proof-grid, #wr4 .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
   :root { --page-gutter: 16px; }
   #wr4 .section, #wr4 .publication { padding-block: 32px; }
   #wr4 nav { gap: 16px; }
-  #wr4 .hero-grid, #wr4 .step-grid, #wr4 .card-grid, #wr4 .columns { grid-template-columns: 1fr; }
-  #wr4 .portrait { max-width: 320px; justify-self: center; }
+  #wr4 .study-link { grid-template-columns: 1fr auto; gap: 8px; }
+  #wr4 .study-link p { grid-column: 1 / -1; }
+  #wr4 .study-link span { grid-area: 1 / 2; }
+  #wr4 #expertise .card-grid, #wr4 .card-grid, #wr4 .columns { grid-template-columns: 1fr; }
+  #wr4 .hero-grid { grid-template-columns: 1fr min(23vw, 120px); gap: 16px 8px; }
+  #wr4 .hero h1 { font-size: clamp(28px, 8vw, 42px); align-self: center; }
+  #wr4 .tagline { font-size: clamp(18px, 4.9vw, 22px); }
+  #wr4 .portrait { grid-area: 1 / 2; }
+  #wr4 .hero-copy { grid-column: 1 / -1; }
   #wr4 .proof-tile { padding: 16px 8px; }
   #wr4 .hero-copy > p:first-of-type { font-size: 19px; }
   #wr4 .actions { gap: 8px; }

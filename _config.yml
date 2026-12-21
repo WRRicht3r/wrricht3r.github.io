@@ -8,3 +8,8 @@ exclude: [README.md, AGENTS.md, Gemfile, Gemfile.lock, scripts]
 
 linkedin: "https://www.linkedin.com/in/williamrichter-web3/"
 github_profile: "https://github.com/WRRicht3r"
+
+collections:
+  cases:
+    output: true
+    permalink: /work/:name/

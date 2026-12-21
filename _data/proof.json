@@ -1,13 +1,13 @@
 [
   {
-    "value": "Soramitsu",
-    "label": "Central bank payment proposals",
-    "anchor": "institutional"
+    "value": "Fearless Wallet",
+    "label": "Published Android 4.2.0 and fixed a staking crash",
+    "anchor": "product"
   },
   {
-    "value": "Presto",
-    "label": "NGO proposal and delivery",
-    "anchor": "work"
+    "value": "31 monthly records",
+    "label": "SORA governance reporting, May 2023 to November 2025",
+    "anchor": "reporting"
   },
   {
     "value": "Hyperledger Iroha",
@@ -15,8 +15,8 @@
     "anchor": "open-source"
   },
   {
-    "value": "40+ memoranda",
-    "label": "Milestone payout reporting",
-    "anchor": "reporting"
+    "value": "Soramitsu",
+    "label": "Central bank and payment-system proposals",
+    "anchor": "institutional"
   }
 ]

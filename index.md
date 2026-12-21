@@ -1,11 +1,12 @@
 ---
 layout: portfolio
 permalink: /
-title: "William Richter | Research, Technology & Strategic Communications"
-description: "William Richter helps organisations explain emerging technology and digital finance through research, technical writing, proposals and stakeholder communications."
-social_description: "Multidisciplinary research, communications and technology professional with deep expertise in blockchain and digital finance. Research, technical writing, strategic content and stakeholder communications across emerging technology, finance and public institutions."
+title: "William Richter | Technology Ecosystem & Adoption Strategist"
+description: "Technology ecosystem and adoption strategist connecting engineering, product, commercial stakeholders and users. Experience in fintech, digital finance, open-source technology and cross-functional execution."
 ---
 
-I help organisations translate complex technology, financial innovation and institutional developments into clear, credible and actionable content.
+I help growing technology companies bridge the gap between what they build and what their markets actually need.
 
-My work spans research, technical documentation, thought leadership, strategic content, proposals and stakeholder communications, with particular expertise in emerging technology, digital finance and open-source ecosystems.
+Combining technical understanding, ecosystem development, strategic communications and hands-on execution, I connect engineering, product teams, commercial stakeholders, and users to help innovative technologies gain meaningful adoption.
+
+Based in Zug, Switzerland. Working internationally in English and Spanish.
