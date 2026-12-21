@@ -1,12 +1,16 @@
-- title: Research & Market Intelligence
-  text: I turn interviews, technical sources and market developments into briefings that help teams assess emerging technologies.
-- title: Technical & Product Communications
-  text: I write documentation, tutorials and release notes that show developers and customers how to use a product.
-- title: Content & Thought Leadership
-  text: I develop articles and executive perspectives grounded in research, interviews and the questions readers ask.
-- title: Institutional & Public-Sector Communications
-  text: I work with engineers on proposals and tender responses that help procurement teams compare requirements with capabilities.
-- title: Marketing & Ecosystem Communications
-  text: I translate product changes into launch messages, feature guides and educational content for existing and prospective users.
-- title: Governance & Stakeholder Reporting
-  text: I connect project commitments, delivery milestones and reported payouts so stakeholders can follow progress.
+- title: Technology & Product Intelligence
+  text: I investigate problems with engineers, test fixes with AI assistance and turn what I learn into product guidance for users and developers.
+  example: Fearless Wallet
+  anchor: product
+- title: Ecosystem Strategy & Adoption
+  text: I connect developers, partners and users through local communities. Their feedback tells me which features need a better explanation and which need more work.
+  example: SORA ambassadors
+  anchor: ambassadors
+- title: Strategic Execution & Cross-Functional Delivery
+  text: I turn an open client brief into a proposal, negotiate scope and keep engineers and decision-makers working towards the same milestones.
+  example: Presto
+  anchor: presto
+- title: Digital Finance & Technology Innovation
+  text: My work in blockchain infrastructure, digital payments and central bank digital currencies shapes how I assess new technology. Who benefits, who pays and who decides?
+  example: SORA governance
+  anchor: reporting

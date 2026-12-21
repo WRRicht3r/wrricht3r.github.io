@@ -10,13 +10,14 @@
 </head>
 <body>
 <div id="wr4">
+<a class="skip-link" href="#main">Skip to content</a>
 <header>
   <div class="container header-inner">
-    <a class="logo" href="{{ '/' | relative_url }}">WR.</a>
+    <a class="logo" aria-label="WR. William Richter homepage" href="{{ '/' | relative_url }}">WR.</a>
     <nav aria-label="Publication navigation"><a href="{{ '/' | relative_url }}">← Back to portfolio</a></nav>
   </div>
 </header>
-<main class="publication">{{ content }}</main>
+<main id="main" class="publication">{{ content }}</main>
 </div>
 </body>
 </html>

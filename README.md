@@ -1,7 +1,7 @@
 
 # William Richter — Professional Portfolio
 
-Portfolio of research, technology and strategic communications work, including digital finance, open-source software and journalism.
+Technology ecosystem and adoption strategy portfolio. Each Markdown file in _cases/ generates a homepage card and a shareable page under /work/.
 
 ## Previewing Changes Before a Pull Request
 

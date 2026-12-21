@@ -1,0 +1,11 @@
+---
+layout: publication
+---
+<article class="study">
+  <div class="label">Behind the Work · {{ page.project | escape }}</div>
+  <h1>{{ page.headline | escape }}</h1>
+  <p class="lead">{{ page.description | escape }}</p>
+  <p><strong>Capabilities</strong> · {{ page.skills | escape }}</p>
+  {{ content }}
+  <div class="links"><a href="{{ '/#work' | relative_url }}">All case studies</a><a href="{{ '/#contact' | relative_url }}">Get in touch</a></div>
+</article>
