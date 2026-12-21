@@ -57,7 +57,7 @@
 
   <section class="section" id="expertise">
     <div class="container">
-      <h2>Areas of expertise</h2>
+      <h2>Areas of Expertise</h2>
       <div class="card-grid">
         {% for area in site.data.expertise %}
         <article class="card">
@@ -72,7 +72,7 @@
 
   <section class="section featured" id="work">
     <div class="container">
-      <div class="label">Selected work</div>
+      <div class="label">Selected Work</div>
       <h2>Behind the Work</h2>
       {% assign studies = site.cases | sort: 'order' %}
       <div class="studies">
@@ -90,7 +90,7 @@
 
   <section class="section" id="selected-work-cards">
     <div class="container">
-      <h2>Partnerships, products &amp; open source</h2>
+      <h2>Partnerships, Products &amp; Open Source</h2>
       <div class="card-grid">
         {% for card in site.data.selected_work %}
         <article class="card work-card" id="{{ card.id }}">
@@ -112,11 +112,11 @@
 
   <section class="section institutional" id="institutional">
     <div class="container">
-      <h2>Institutional projects at Soramitsu</h2>
+      <h2>Institutional Projects at Soramitsu</h2>
       <div class="columns">
-        <div><h3>Central bank digital currency</h3>
+        <div><h3>Central Bank Digital Currency</h3>
         <p>I worked through central bank requirements with technical specialists and turned their answers into proposal material that evaluators could check against the brief.</p></div>
-        <div><h3>Payment systems</h3>
+        <div><h3>Payment Systems</h3>
         <p>I translated engineering specifications into tender responses, explaining how the proposed system would meet the institution’s operating requirements.</p></div>
       </div>
       <p>These engagements are confidential. I can <a href="#contact">discuss my role</a> within those agreements.</p>
@@ -125,19 +125,19 @@
 
   <section class="section" id="speaking">
     <div class="container">
-      <h2>Speaking &amp; credentials</h2>
+      <h2>Speaking &amp; Credentials</h2>
       <div class="columns">
         <div>
-          <h3>International talks</h3>
+          <h3>International Talks</h3>
           <ul>
             {% for event in site.data.speaking %}<li>{{ event | escape }}</li>{% endfor %}
           </ul>
           <a href="https://www.publish0x.com/727-ventures/how-polkadot-promotes-mass-adoption-of-web3-during-the-websu-xlqwwlw">Web Summit 2022 recap ↗</a> · <a href="https://medium.com/klaytn/recap-of-ama-with-soramitsu-1d81813e4602">Klaytn partner Q&amp;A</a>
         </div>
         <div>
-          <h3>Professional affiliations</h3>
+          <h3>Professional Affiliations</h3>
           <p>In 2023 I served on the board of the Association of Cryptocurrency Journalists and Researchers as an <a href="https://www.pr.com/press-release/877195">at-large member</a>.</p>
-          <h3>Linux Foundation course certificates</h3>
+          <h3>Linux Foundation Course Certificates</h3>
           <ul class="credentials">
             {% for course in site.data.credentials %}
             <li><span class="badge">{{ course.code }}</span> <a href="{{ course.url }}">{{ course.name | escape }}</a></li>
@@ -160,8 +160,14 @@
 
 <footer class="section contact" id="contact">
   <div class="container">
+    <span class="contact-cat" aria-hidden="true">
+    <svg width="29" height="27" viewBox="0 0 29 27" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+      <path d="M5.4 12.2 5 4.6l6 4.4a12 12 0 0 1 7 0l6-4.4-.4 7.6c1.2 1.2 1.8 2.7 1.8 4.2 0 4.1-4.4 6.5-10.9 6.5S3.6 20.5 3.6 16.4c0-1.5.6-3 1.8-4.2Z"></path>
+      <path d="M9.9 14.5h.2m8.8 0h.2m-6 2.2 1.4 1.1 1.4-1.1M5.8 16.8 1 15.9m4.8 3-4.4 1.2m21.8-3.3 4.8-.9m-4.8 3 4.4 1.2"></path>
+    </svg>
+    </span>
     <div class="label">Contact</div>
-    <h2>Let’s work together</h2>
+    <h2>Let’s Work Together</h2>
     <p>I’m looking for a senior, permanent, fully remote role with a founder-led technology company or scale-up. I’m based in Zug and available for occasional travel.</p>
     <p>I work hands-on as an individual contributor or functional lead in ecosystem development, product adoption and strategic initiatives. I also take on selected independent projects.</p>
     <div class="links">

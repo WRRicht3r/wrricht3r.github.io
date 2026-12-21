@@ -80,6 +80,8 @@ body { margin: 0; }
 
 #wr4 .about { background: #fff; }
 #wr4 .contact { background: var(--green); color: var(--paper); }
+#wr4 .contact .container { position: relative; }
+#wr4 .contact-cat { position: absolute; top: 0; right: 0; color: #dce7dd; }
 #wr4 .contact .label { color: #bfd2c4; }
 #wr4 .contact p { color: #dce7dd; }
 

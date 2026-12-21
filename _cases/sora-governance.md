@@ -3,17 +3,17 @@ layout: "case"
 order: 3
 anchor: "reporting"
 project: "SORA"
-headline: "Governance and financial accountability"
-title: "SORA · Governance and financial accountability | William Richter"
+headline: "Governance and Financial Accountability"
+title: "SORA · Governance and Financial Accountability | William Richter"
 description: "I built a monthly process that let community members trace development work from reported hours to a funding decision."
 skills: "Process design, operational accountability, stakeholder scrutiny"
 ---
 
-## What did the funding buy?
+## What Did the Funding Buy?
 
 A request for funds gave voters a number. It didn’t always tell them what engineers had worked on, how long it took or what they delivered. That made even a reasonable request difficult to assess.
 
-## Building a public record
+## Building a Public Record
 
 I collected technical hours and monthly outputs, tallied invoices and prepared a memorandum explaining the proposed allocation. I submitted funding proposals, answered questions from council and community members and followed each public referendum. I recorded payment updates separately from the vote.
 
@@ -22,7 +22,7 @@ I collected technical hours and monthly outputs, tallied invoices and prepared a
 <p><strong>After</strong> · Hours and outputs → invoice and memo → council motion → public vote → payment update</p>
 </div>
 
-## A decision and a payment are different events
+## A Decision and a Payment Are Different Events
 
 I opened monthly tracking issues covering May 2023 through November 2025 in [SORA Accounting](https://github.com/sora-xor/sora-accounting/issues?q=is%3Aissue+author%3AWRRicht3r+memo). Of those 31 issues, 22 explicitly record payment in full. A missing comment leaves the payment status uncertain. I reported the decisions and payments. The council and community handled governance, and I had no authority to release funds.
 
