@@ -5,24 +5,30 @@ anchor: "product"
 project: "Fearless Wallet"
 headline: "Product Recovery across Two Mobile Apps"
 title: "Fearless Wallet · Product Recovery across Two Mobile Apps | William Richter"
-description: "When staking crashed on Android, I traced the failure with engineers, tested a fix and helped get version 4.2.0 out the door."
-skills: "Product investigation, AI-assisted development, release coordination"
+description: "I used Codex to review the wallet’s code, fixed a staking crash, and published Android 4.2.0. I also tackled build problems on iOS."
+skills: "Product investigation, AI-assisted code review, testing and release management"
 ---
 
-## A User Problem with No Quick Handoff
+## From User Reports to Source Code
 
-A change upstream in Substrate left users facing a crash when they tried to stake. I knew the wallet from the ecosystem side. Waiting for a release update would have left me with very little to tell them.
+I knew Fearless Wallet from the ecosystem side. When a change in Substrate caused the Android app to crash during staking, I wanted to know what the wallet expected from the network and what it actually received.
 
-I used AI tools to explore unfamiliar code, checked my understanding with engineers and tested changes. I split the work into problems a reviewer could assess separately. Could a user open staking? Could we build the app reliably? Would the release work on current Android devices?
+I took on the recovery work independently. I used Codex to trace how data moved through the codebase, challenge assumptions in the implementation, and explore possible fixes. I decided what to change, implemented the fixes, and tested them.
 
-## Getting Android Ready to Ship
+## What Happens When the Data Is Missing?
 
-I submitted the [staking fix](https://github.com/soramitsu/fearless-Android/pull/1245), merged in January 2026, and worked on [native library checks](https://github.com/soramitsu/fearless-Android/pull/1240) and [release builds](https://github.com/soramitsu/fearless-Android/pull/1246). I published [Android 4.2.0](https://github.com/soramitsu/fearless-Android/releases/tag/v4.2.0) on 9 March 2026 and followed up with [post-release fixes](https://github.com/soramitsu/fearless-Android/pull/1255).
+The wallet needed to know the current staking period, called the active era. The code assumed that data would always be there. I changed two places where the wallet read it so the app would skip missing values and wait for valid data before trying to interpret it.
 
-The team release included Android 15 readiness, TON transfers, WalletConnect changes and improvements to confirmation screens. The team also repaired how staking status refreshed after a network switch. [Deneath contributed the Coinbase integration](https://github.com/soramitsu/fearless-Android/pull/1224). Adding a way to buy assets mattered to new users. Existing users also needed to be able to open the wallet and stake. I treated reliability as part of the product experience.
+My [staking fix](https://github.com/soramitsu/fearless-Android/pull/1245) merged in January 2026. I also corrected how the wallet refreshed staking status when a user switched networks.
 
-## Making iOS Easier to Work On
+## Shipping Android 4.2.0
 
-On iOS I worked through dependency and build problems, testing repeatedly as the Apple and Polkadot tooling evolved. My [iOS pull request](https://github.com/soramitsu/fearless-iOS/pull/1297), merged on 19 May 2026, brought build checks, dependency changes and a maintenance plan into the shared codebase.
+I added [checks for native libraries](https://github.com/soramitsu/fearless-Android/pull/1240), fixed [release build problems](https://github.com/soramitsu/fearless-Android/pull/1246), and published [Android 4.2.0](https://github.com/soramitsu/fearless-Android/releases/tag/v4.2.0) on 9 March 2026. I followed up with [fixes for crashes reported after release](https://github.com/soramitsu/fearless-Android/pull/1255).
 
-That merge gave the next developer a starting point. A merged branch alone can’t tell us which changes reached the App Store or how often users encountered crashes afterwards.
+The release included Android 15 compatibility, TON transfers, WalletConnect changes, improvements to confirmation screens, and [Deneath’s earlier Coinbase integration](https://github.com/soramitsu/fearless-Android/pull/1224).
+
+## Making iOS Easier to Build
+
+On iOS, I worked through dependency conflicts and repeatedly tested builds as Apple and Polkadot tooling changed. I documented the remaining maintenance work so the next developer could see what I had tested and where to pick up.
+
+My [iOS pull request](https://github.com/soramitsu/fearless-iOS/pull/1297) merged on 19 May 2026. It brought the dependency updates, automated build checks, and maintenance plan into the shared codebase.
