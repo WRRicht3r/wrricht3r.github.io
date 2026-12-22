@@ -19,7 +19,7 @@ I took on the recovery work independently. I used Codex to trace how data moved 
 
 The wallet needed to know the current staking period, called the active era. The code assumed that data would always be there. I changed two places where the wallet read it so the app would skip missing values and wait for valid data before trying to interpret it.
 
-My [staking fix](https://github.com/soramitsu/fearless-Android/pull/1245) merged in January 2026. I also corrected how the wallet refreshed staking status when a user switched networks.
+My [staking fix](https://github.com/soramitsu/fearless-Android/pull/1245) merged on 29 January 2026. I also corrected how the wallet refreshed staking status when a user switched networks.
 
 ## Shipping Android 4.2.0
 
@@ -29,6 +29,8 @@ The release included Android 15 compatibility, TON transfers, WalletConnect chan
 
 ## Making iOS Easier to Build
 
-On iOS, I worked through dependency conflicts and repeatedly tested builds as Apple and Polkadot tooling changed. I documented the remaining maintenance work so the next developer could see what I had tested and where to pick up.
+On iOS, I worked through dependency conflicts and repeatedly tested builds as Apple and Polkadot tooling changed. I changed the test script to select a specific iOS simulator by its unique identifier, so the build system could tell similar devices apart.
+
+I documented the remaining maintenance work so the next developer could see what I had tested and where to pick up.
 
 My [iOS pull request](https://github.com/soramitsu/fearless-iOS/pull/1297) merged on 19 May 2026. It brought the dependency updates, automated build checks, and maintenance plan into the shared codebase.

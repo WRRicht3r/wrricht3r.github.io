@@ -2,7 +2,7 @@
   {
     "source": "Open-source documentation",
     "title": "Hyperledger Iroha",
-    "description": "I review setup instructions from a developer’s perspective. Could someone run the Fujiwara test network on their own hardware? I opened the tutorial request and started a walkthrough.",
+    "description": "As a documentation maintainer, I raised a practical question in July 2025. How could developers run the Fujiwara test network on their own hardware? I opened an Iroha tutorial request and linked my SORA Wiki draft for review.",
     "links": [
       {
         "label": "Maintainer listing",
@@ -13,7 +13,7 @@
         "url": "https://github.com/hyperledger-iroha/iroha-docs/issues/523"
       },
       {
-        "label": "Walkthrough draft",
+        "label": "SORA v3 draft (closed without merging)",
         "url": "https://github.com/sora-xor/sora-docs/pull/338"
       }
     ],
@@ -23,7 +23,7 @@
     "id": "wiki",
     "source": "Developer enablement",
     "title": "SORA Wiki",
-    "description": "I removed obsolete token listings, added SORA v3 explanations with images and flagged mobile navigation problems for maintainers.",
+    "description": "I reported a mobile navigation problem in September 2023. In April 2025, I merged a wiki update that removed obsolete token listings and explained SORA v3 with images.",
     "links": [
       {
         "label": "Review my changes",
@@ -39,7 +39,7 @@
     "id": "klaytn",
     "source": "Partner coordination",
     "title": "Klaytn Exchange Testnet",
-    "description": "I worked with the product owner on reports, joined partner calls and coordinated joint announcements. The project team resolved 154 issues during testing.",
+    "description": "I worked with the product owner on progress reports, joined partner calls and coordinated joint announcements. By the end of testing in January 2023, the project team had resolved 154 issues, including 52 bugs.",
     "links": [
       {
         "label": "Team results",
@@ -70,7 +70,7 @@
     "description": "I reconciled feedback and deadlines across two companies, secured approvals, published via GitHub and Vercel and distributed the finished pieces.",
     "links": [
       {
-        "label": "Joint venture background",
+        "label": "First release · April 2023",
         "url": "https://soramitsu.co.jp/fil-blockchain-launch"
       }
     ]

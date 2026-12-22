@@ -21,6 +21,6 @@ I also designed the logo and helped explain the product at launch. Doing both fo
 
 ## Where My Contribution Ends
 
-My [March 2026 contribution](https://github.com/sora-xor/sora2-network/commit/903c13ccb2a6a0f427c516ce0d7da82b9c72dc67) put the prototype and its initial settings in the open. Community developers could inspect and extend it.
+My [27 March 2026 contribution](https://github.com/sora-xor/sora2-network/commit/903c13ccb2a6a0f427c516ce0d7da82b9c72dc67) put the prototype and its initial settings in the open. Community developers could inspect and extend it.
 
-Subsequent engineering included [Makoto Takemiya’s changes to outcome reporting](https://github.com/sora-xor/sora2-network/pull/1364). The contributors who refined and deployed [Polkamarkt](https://polkamarkt.com/) took the product beyond my original prototype.
+On 4 June 2026, the team merged [Makoto Takemiya’s changes to outcome reporting](https://github.com/sora-xor/sora2-network/pull/1364). The contributors who refined and deployed [Polkamarkt](https://polkamarkt.com/) took the product beyond my original prototype.
