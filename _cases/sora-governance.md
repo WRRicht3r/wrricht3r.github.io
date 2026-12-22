@@ -5,7 +5,7 @@ anchor: "reporting"
 project: "SORA"
 headline: "Governance and Financial Accountability"
 title: "SORA · Governance and Financial Accountability | William Richter"
-description: "I built a monthly process that let community members trace development work from reported hours to a funding decision."
+description: "I set up a monthly process that let voters trace engineering hours and deliverables through to funding decisions and reported payments."
 skills: "Process design, operational accountability, stakeholder scrutiny"
 ---
 
@@ -15,7 +15,9 @@ A request for funds gave voters a number. It didn’t always tell them what engi
 
 ## Building a Public Record
 
-I collected technical hours and monthly outputs, tallied invoices and prepared a memorandum explaining the proposed allocation. I submitted funding proposals, answered questions from council and community members and followed each public referendum. I recorded payment updates separately from the vote.
+Each month I brought together engineers’ reported hours, the work they delivered and the invoices. I wrote a memorandum explaining the proposed allocation and submitted the funding proposal.
+
+I answered questions from the council and community, tracked each referendum and recorded payment updates separately from the vote.
 
 <div class="process">
 <p><strong>Before</strong> · Funding request → questions about the work</p>

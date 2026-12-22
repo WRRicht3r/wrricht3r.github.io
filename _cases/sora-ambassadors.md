@@ -5,7 +5,7 @@ anchor: "ambassadors"
 project: "SORA"
 headline: "A Multilingual Ambassador Programme"
 title: "SORA · A Multilingual Ambassador Programme | William Richter"
-description: "I started a network of contributors who could explain SORA in their own languages and bring local questions back to the team."
+description: "I built a multilingual ambassador programme and used weekly meetings to decide which features needed a clearer local explanation."
 skills: "Localisation, contributor coordination, community distribution"
 ---
 
@@ -15,11 +15,11 @@ The team could publish an announcement once and reach everyone who already follo
 
 ## A Weekly Editorial Routine
 
-I set up the ambassador programme from scratch. Each week I met with contributors, agreed on tasks and incentives and helped them decide which parts of the official material needed translation, context or a local example.
+Each week, contributors and I agreed on tasks and incentives. I helped them prioritise what to translate and where a local example would explain a feature better than a direct translation.
 
-Contributors produced and shared material in their own channels. I provided editorial guidance and brought their questions back into the next meeting. The people explaining a feature were also well placed to tell us where the explanation broke down.
+Contributors wrote and shared material in their own channels. I coached them on how to explain features and brought their questions back to the next meeting. We used those questions to decide what needed a clearer explanation next.
 
-The [Spanish referral guide](https://wiki.sora.org/es/referral.html) illustrates the kind of practical information a local audience needs. The [wiki contribution process](https://wiki.sora.org/contribute.html) shows how community members can propose changes. Both are examples from the wider ecosystem.
+The [Spanish referral guide](https://wiki.sora.org/es/referral.html) illustrates the kind of practical information a local audience needs. The [wiki contribution process](https://wiki.sora.org/contribute.html) shows how community members can propose changes. Both come from the wider SORA ecosystem.
 
 ## A Lesson from a Separate Builder Programme
 
