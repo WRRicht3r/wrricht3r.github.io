@@ -2,7 +2,7 @@
 layout: portfolio
 permalink: /
 title: "William Richter | Technology Ecosystem & Adoption Strategist"
-description: "Former Head of Ecosystem Growth at Soramitsu. I help founder-led technology companies and scale-ups turn client briefs into pilots and resolve barriers to product adoption."
+description: "I help founder-led technology companies and scale-ups turn client briefs into pilots and resolve barriers to product adoption."
 ---
 
 I help growing technology companies bridge the gap between what they build and what their markets actually need.
